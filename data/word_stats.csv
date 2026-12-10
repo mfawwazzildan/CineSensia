@@ -1,0 +1,61 @@
+sentiment,kind,term,count,per_100_reviews
+Negative,Unigram,viewers,22,47.82608695652174
+Negative,Unigram,reservations,20,43.47826086956522
+Negative,Unigram,fans,16,34.78260869565217
+Negative,Unigram,drama,11,23.91304347826087
+Negative,Unigram,essential,8,17.391304347826086
+Negative,Unigram,patient,7,15.217391304347826
+Negative,Unigram,slow,6,13.043478260869565
+Negative,Unigram,not,5,10.869565217391305
+Negative,Unigram,subject,5,10.869565217391305
+Negative,Unigram,funny,4,8.695652173913043
+Negative,Bigram,patient viewers,4,8.695652173913043
+Negative,Bigram,casual viewers,3,6.521739130434782
+Negative,Bigram,reservations fans,3,6.521739130434782
+Negative,Bigram,second half,3,6.521739130434782
+Negative,Bigram,not suit,3,6.521739130434782
+Negative,Bigram,deeply affecting,2,4.3478260869565215
+Negative,Bigram,science fiction,2,4.3478260869565215
+Negative,Bigram,genre fans,2,4.3478260869565215
+Negative,Bigram,big hearted,2,4.3478260869565215
+Negative,Bigram,running time,2,4.3478260869565215
+Neutral,Unigram,viewers,32,47.05882352941177
+Neutral,Unigram,fans,23,33.8235294117647
+Neutral,Unigram,essential,16,23.529411764705884
+Neutral,Unigram,drama,14,20.58823529411765
+Neutral,Unigram,reservations,12,17.647058823529413
+Neutral,Unigram,long,11,16.176470588235293
+Neutral,Unigram,films,10,14.705882352941176
+Neutral,Unigram,wanting,9,13.235294117647058
+Neutral,Unigram,slow,9,13.235294117647058
+Neutral,Unigram,not,8,11.764705882352942
+Neutral,Bigram,second half,5,7.352941176470588
+Neutral,Bigram,published reviews,4,5.882352941176471
+Neutral,Bigram,reviews celluloid,4,5.882352941176471
+Neutral,Bigram,not rated,4,5.882352941176471
+Neutral,Bigram,family drama,4,5.882352941176471
+Neutral,Bigram,viewers wanting,3,4.411764705882353
+Neutral,Bigram,martial arts,3,4.411764705882353
+Neutral,Bigram,essential viewing,3,4.411764705882353
+Neutral,Bigram,adventurous viewers,3,4.411764705882353
+Neutral,Bigram,horror fans,2,2.9411764705882355
+Positive,Unigram,viewers,164,39.70944309927361
+Positive,Unigram,fans,115,27.84503631961259
+Positive,Unigram,best,102,24.69733656174334
+Positive,Unigram,reservations,84,20.338983050847457
+Positive,Unigram,films,74,17.91767554479419
+Positive,Unigram,drama,74,17.91767554479419
+Positive,Unigram,ideal,67,16.222760290556902
+Positive,Unigram,essential,54,13.075060532687651
+Positive,Unigram,enjoy,49,11.864406779661017
+Positive,Unigram,funny,49,11.864406779661017
+Positive,Bigram,published reviews,26,6.295399515738499
+Positive,Bigram,reviews celluloid,26,6.295399515738499
+Positive,Bigram,not rated,26,6.295399515738499
+Positive,Bigram,patient viewers,25,6.053268765133172
+Positive,Bigram,critics say,19,4.600484261501211
+Positive,Bigram,martial arts,18,4.358353510895884
+Positive,Bigram,action fans,16,3.87409200968523
+Positive,Bigram,viewers ready,14,3.389830508474576
+Positive,Bigram,recent years,9,2.179176755447942
+Positive,Bigram,science fiction,9,2.179176755447942

@@ -1,0 +1,497 @@
+movie_id,title,release_year,decade,century,director,genre,celluloid_score,source_url,sentiment_score,review_count
+the-godfather-1972,The Godfather,1972,1970,20,Francis Ford Coppola,"Crime, Drama",95.0,https://celluloidscore.com/movies/the-godfather-1972/,0.175,1
+parasite-2019,Parasite,2019,2010,21,Bong Joon Ho,"Thriller, Drama",93.0,https://celluloidscore.com/movies/parasite-2019/,0.0625,1
+seven-samurai-1954,Seven Samurai,1954,1950,20,Akira Kurosawa,"Action, Drama",93.0,https://celluloidscore.com/movies/seven-samurai-1954/,0.19,1
+tokyo-story-1953,Tokyo Story,1953,1950,20,Yasujirô Ozu,Drama,93.0,https://celluloidscore.com/movies/tokyo-story-1953/,0.3066666666666667,1
+rashomon-1950,Rashomon,1950,1950,20,Akira Kurosawa,"Crime, Drama",92.0,https://celluloidscore.com/movies/rashomon-1950/,0.03333333333333333,1
+spirited-away-2001,Spirited Away,2001,2000,21,Hayao Miyazaki,"Animation, Fantasy",92.0,https://celluloidscore.com/movies/spirited-away-2001/,0.18958333333333333,1
+the-leopard-1963,The Leopard,1963,1960,20,Luchino Visconti,"Drama, History",92.0,https://celluloidscore.com/movies/the-leopard-1963/,0.525,1
+8-half-1963,8½,1963,1960,20,Federico Fellini,Drama,91.0,https://celluloidscore.com/movies/8-half-1963/,0.26666666666666666,1
+la-dolce-vita-1960,La Dolce Vita,1960,1960,20,Federico Fellini,Drama,91.0,https://celluloidscore.com/movies/la-dolce-vita-1960/,0.3,1
+lawrence-of-arabia-1962,Lawrence of Arabia,1962,1960,20,David Lean,"Adventure, Biography",91.0,https://celluloidscore.com/movies/lawrence-of-arabia-1962/,0.3666666666666667,1
+metropolis-1927,Metropolis,1927,1920,20,Fritz Lang,"Sci-Fi, Drama",91.0,https://celluloidscore.com/movies/metropolis-1927/,0.1875,1
+ran-1985,Ran,1985,1980,20,Akira Kurosawa,"Action, Drama",91.0,https://celluloidscore.com/movies/ran-1985/,-0.125,1
+pans-labyrinth-2006,Pan's Labyrinth,2006,2000,21,Guillermo del Toro,"Fantasy, Drama",90.0,https://celluloidscore.com/movies/pans-labyrinth-2006/,0.26666666666666666,1
+portrait-of-a-lady-on-fire-2019,Portrait of a Lady on Fire,2019,2010,21,Céline Sciamma,"Romance, Drama",90.0,https://celluloidscore.com/movies/portrait-of-a-lady-on-fire-2019/,0.64,1
+pulp-fiction-1994,Pulp Fiction,1994,1990,20,Quentin Tarantino,"Crime, Drama",90.0,https://celluloidscore.com/movies/pulp-fiction-1994/,0.2833333333333333,1
+the-dark-knight-2008,The Dark Knight,2008,2000,21,Christopher Nolan,"Action, Crime",90.0,https://celluloidscore.com/movies/the-dark-knight-2008/,0.19166666666666665,1
+the-shawshank-redemption-1994,The Shawshank Redemption,1994,1990,20,Frank Darabont,Drama,90.0,https://celluloidscore.com/movies/the-shawshank-redemption-1994/,0.39999999999999997,1
+12-angry-men-1957,12 Angry Men,1957,1950,20,Sidney Lumet,Drama,89.0,https://celluloidscore.com/movies/12-angry-men-1957/,0.32333333333333336,1
+das-boot-1981,Das Boot,1981,1980,20,Wolfgang Petersen,"War, Drama",89.0,https://celluloidscore.com/movies/das-boot-1981/,0.0625,1
+raise-the-red-lantern-1991,Raise the Red Lantern,1991,1990,20,Zhang Yimou,Drama,89.0,https://celluloidscore.com/movies/raise-the-red-lantern-1991/,0.125,1
+schindler-s-list-1993,Schindler's List,1993,1990,20,Steven Spielberg,"Drama, History",89.0,https://celluloidscore.com/movies/schindler-s-list-1993/,1.1102230246251566e-17,1
+shoplifters-2018,Shoplifters,2018,2010,21,Hirokazu Kore-eda,"Drama, Crime",89.0,https://celluloidscore.com/movies/shoplifters-2018/,-0.046666666666666676,1
+the-general-1926,The General,1926,1920,20,Clyde Bruckman & Buster Keaton,"Comedy, War",89.0,https://celluloidscore.com/movies/the-general-1926/,0.48750000000000004,1
+the-godfather-part-ii-1974,The Godfather Part II,1974,1970,20,Francis Ford Coppola,"Drama, Crime",89.0,https://celluloidscore.com/movies/the-godfather-part-ii-1974/,-0.013333333333333336,1
+the-lives-of-others-2006,The Lives of Others,2006,2000,21,Florian Henckel von Donnersmarck,"Drama, Thriller",89.0,https://celluloidscore.com/movies/the-lives-of-others-2006/,0.023809523809523805,1
+the-lord-of-the-rings-the-return-of-the-king-2003,The Lord of the Rings: The Return of the King,2003,2000,21,Peter Jackson,"Adventure, Fantasy",89.0,https://celluloidscore.com/movies/the-lord-of-the-rings-the-return-of-the-king-2003/,0.16249999999999998,1
+whiplash-2014,Whiplash,2014,2010,21,Damien Chazelle,"Drama, Music",89.0,https://celluloidscore.com/movies/whiplash-2014/,0.5,1
+a-prophet-2009,A Prophet,2009,2000,21,Jacques Audiard,"Crime, Drama",88.0,https://celluloidscore.com/movies/a-prophet-2009/,0.5916666666666667,1
+amour-2012,Amour,2012,2010,21,Michael Haneke,"Drama, Romance",88.0,https://celluloidscore.com/movies/amour-2012/,0.07333333333333333,1
+crouching-tiger-hidden-dragon-2000,"Crouching Tiger, Hidden Dragon",2000,2000,20,Ang Lee,"Action, Romance",88.0,https://celluloidscore.com/movies/crouching-tiger-hidden-dragon-2000/,0.30000000000000004,1
+farewell-my-concubine-1993,Farewell My Concubine,1993,1990,20,Chen Kaige,Drama,88.0,https://celluloidscore.com/movies/farewell-my-concubine-1993/,0.36,1
+im-still-here-2024,I'm Still Here,2024,2020,21,Walter Salles,"Drama, Biography",88.0,https://celluloidscore.com/movies/im-still-here-2024/,-0.12000000000000002,1
+in-the-mood-for-love-2000,In the Mood for Love,2000,2000,20,Wong Kar-wai,"Romance, Drama",88.0,https://celluloidscore.com/movies/in-the-mood-for-love-2000/,0.4375,1
+macario-1960,Macario,1960,1960,20,Roberto Gavaldón,"Drama, Fantasy",88.0,https://celluloidscore.com/movies/macario-1960/,0.16249999999999998,1
+paddington-2-2017,Paddington 2,2017,2010,21,Paul King,"Family, Comedy",88.0,https://celluloidscore.com/movies/paddington-2-2017/,0.7333333333333334,1
+perfect-days-2023,Perfect Days,2023,2020,21,Wim Wenders,Drama,88.0,https://celluloidscore.com/movies/perfect-days-2023/,0.10833333333333334,1
+roma-2018,Roma,2018,2010,21,Alfonso Cuarón,Drama,88.0,https://celluloidscore.com/movies/roma-2018/,0.2125,1
+star-wars-1977,Star Wars,1977,1970,20,George Lucas,"Sci-Fi, Adventure",88.0,https://celluloidscore.com/movies/star-wars-1977/,0.0,1
+the-diving-bell-and-the-butterfly-2007,The Diving Bell and the Butterfly,2007,2000,21,Julian Schnabel,"Drama, Biography",88.0,https://celluloidscore.com/movies/the-diving-bell-and-the-butterfly-2007/,0.08333333333333333,1
+the-pianist-2002,The Pianist,2002,2000,21,Roman Polanski,"Drama, War",88.0,https://celluloidscore.com/movies/the-pianist-2002/,0.25,1
+the-truman-show-1998,The Truman Show,1998,1990,20,Peter Weir,"Comedy, Drama",88.0,https://celluloidscore.com/movies/the-truman-show-1998/,0.20714285714285713,1
+2001-a-space-odyssey-1968,2001: A Space Odyssey,1968,1960,20,Stanley Kubrick,"Sci-Fi, Mystery",87.0,https://celluloidscore.com/movies/2001-a-space-odyssey-1968/,-0.35,1
+all-about-my-mother-1999,All About My Mother,1999,1990,20,Pedro Almodóvar,Drama,87.0,https://celluloidscore.com/movies/all-about-my-mother-1999/,0.27499999999999997,1
+all-we-imagine-as-light,All We Imagine as Light,2024,2020,21,Payal Kapadia,Drama,87.0,https://celluloidscore.com/movies/all-we-imagine-as-light/,0.27499999999999997,1
+call-me-by-your-name-2017,Call Me by Your Name,2017,2010,21,Luca Guadagnino,"Romance, Drama",87.0,https://celluloidscore.com/movies/call-me-by-your-name-2017/,0.33999999999999997,1
+coco-2017,Coco,2017,2010,21,Lee Unkrich,"Animation, Family",87.0,https://celluloidscore.com/movies/coco-2017/,0.13888888888888887,1
+deaf-president-now,Deaf President Now!,2025,2020,21,Nyle DiMarco & Davis Guggenheim,Documentary,87.0,https://celluloidscore.com/movies/deaf-president-now/,0.08333333333333333,1
+drive-my-car-2021,Drive My Car,2021,2020,21,Ryusuke Hamaguchi,Drama,87.0,https://celluloidscore.com/movies/drive-my-car-2021/,0.3,1
+et-the-extra-terrestrial-1982,E.T. the Extra-Terrestrial,1982,1980,20,Steven Spielberg,"Family, Sci-Fi",87.0,https://celluloidscore.com/movies/et-the-extra-terrestrial-1982/,0.35,1
+it-was-just-an-accident,It Was Just an Accident,2025,2020,21,Jafar Panahi,Thriller,87.0,https://celluloidscore.com/movies/it-was-just-an-accident/,0.17857142857142858,1
+la-haine-1995,La Haine,1995,1990,20,Mathieu Kassovitz,"Drama, Crime",87.0,https://celluloidscore.com/movies/la-haine-1995/,0.2833333333333333,1
+memories-of-murder-2003,Memories of Murder,2003,2000,21,Bong Joon Ho,"Crime, Drama",87.0,https://celluloidscore.com/movies/memories-of-murder-2003/,0.21666666666666667,1
+sholay-1975,Sholay,1975,1970,20,Ramesh Sippy,"Action, Western",87.0,https://celluloidscore.com/movies/sholay-1975/,0.046875,1
+the-good-the-bad-and-the-ugly-1966,"The Good, the Bad and the Ugly",1966,1960,20,Sergio Leone,Western,87.0,https://celluloidscore.com/movies/the-good-the-bad-and-the-ugly-1966/,0.0,1
+the-handmaiden-2016,The Handmaiden,2016,2010,21,Park Chan-wook,"Romance, Thriller",87.0,https://celluloidscore.com/movies/the-handmaiden-2016/,0.2916666666666667,1
+the-incredibles-2004,The Incredibles,2004,2000,21,Brad Bird,"Action, Adventure",87.0,https://celluloidscore.com/movies/the-incredibles-2004/,0.2510204081632653,1
+the-lord-of-the-rings-the-fellowship-of-the-ring-2001,The Lord of the Rings: The Fellowship of the Ring,2001,2000,21,Peter Jackson,"Adventure, Fantasy",87.0,https://celluloidscore.com/movies/the-lord-of-the-rings-the-fellowship-of-the-ring-2001/,0.65,1
+the-lord-of-the-rings-the-two-towers-2002,The Lord of the Rings: The Two Towers,2002,2000,21,Peter Jackson,"Adventure, Fantasy",87.0,https://celluloidscore.com/movies/the-lord-of-the-rings-the-two-towers-2002/,0.1875,1
+the-wild-robot,The Wild Robot,2024,2020,21,Chris Sanders,"Sci-Fi, Animation",87.0,https://celluloidscore.com/movies/the-wild-robot/,0.425,1
+your-name-2016,Your Name,2016,2010,21,Makoto Shinkai,"Animation, Romance",87.0,https://celluloidscore.com/movies/your-name-2016/,0.5772727272727273,1
+anatomy-of-a-fall-2023,Anatomy of a Fall,2023,2020,21,Justine Triet,"Drama, Thriller",86.0,https://celluloidscore.com/movies/anatomy-of-a-fall-2023/,0.19444444444444445,1
+cinema-paradiso-1988,Cinema Paradiso,1988,1980,20,Giuseppe Tornatore,"Drama, Romance",86.0,https://celluloidscore.com/movies/cinema-paradiso-1988/,0.33999999999999997,1
+city-of-god-2002,City of God,2002,2000,21,Fernando Meirelles,"Crime, Drama",86.0,https://celluloidscore.com/movies/city-of-god-2002/,0.010000000000000004,1
+come-see-me-in-the-good-light,Come See Me in the Good Light,2025,2020,21,Ryan White,"Comedy, Drama",86.0,https://celluloidscore.com/movies/come-see-me-in-the-good-light/,0.2333333333333333,1
+dunkirk-2017,Dunkirk,2017,2010,21,Christopher Nolan,"War, Action",86.0,https://celluloidscore.com/movies/dunkirk-2017/,0.6666666666666666,1
+dying-to-survive-2018,Dying to Survive,2018,2010,21,Wen Muye,"Drama, Comedy",86.0,https://celluloidscore.com/movies/dying-to-survive-2018/,-0.11666666666666664,1
+flow-2024,Flow,2024,2020,21,Gints Zilbalodis,Animation,86.0,https://celluloidscore.com/movies/flow-2024/,0.61,1
+harry-potter-and-the-deathly-hallows-part-2-2011,Harry Potter and the Deathly Hallows: Part 2,2011,2010,21,David Yates,"Adventure, Fantasy",86.0,https://celluloidscore.com/movies/harry-potter-and-the-deathly-hallows-part-2-2011/,0.25,1
+jaws-1975,Jaws,1975,1970,20,Steven Spielberg,"Thriller, Adventure",86.0,https://celluloidscore.com/movies/jaws-1975/,0.325,1
+minari-2020,Minari,2020,2020,21,Lee Isaac Chung,Drama,86.0,https://celluloidscore.com/movies/minari-2020/,0.35000000000000003,1
+robot-dreams,Robot Dreams,2023,2020,21,Pablo Berger,"Sci-Fi, Animation",86.0,https://celluloidscore.com/movies/robot-dreams/,0.47333333333333333,1
+the-artist-2011,The Artist,2011,2010,21,Michel Hazanavicius,"Romance, Drama",86.0,https://celluloidscore.com/movies/the-artist-2011/,0.1,1
+the-kings-speech-2010,The King's Speech,2010,2010,21,Tom Hooper,"Drama, History",86.0,https://celluloidscore.com/movies/the-kings-speech-2010/,0.5333333333333333,1
+the-seed-of-the-sacred-fig,The Seed of the Sacred Fig,2024,2020,21,Mohammad Rasoulof,"Drama, Thriller",86.0,https://celluloidscore.com/movies/the-seed-of-the-sacred-fig/,0.14375,1
+toni-erdmann-2016,Toni Erdmann,2016,2010,21,Maren Ade,"Comedy, Drama",86.0,https://celluloidscore.com/movies/toni-erdmann-2016/,0.8,1
+amores-perros-2000,Amores Perros,2000,2000,20,Alejandro González Iñárritu,"Drama, Thriller",85.0,https://celluloidscore.com/movies/amores-perros-2000/,0.2866666666666667,1
+anora,Anora,2024,2020,21,Sean Baker,"Comedy, Drama",85.0,https://celluloidscore.com/movies/anora/,0.16,1
+arisan-2003,Arisan!,2003,2000,21,Nia Dinata,"Comedy, Drama",85.0,https://celluloidscore.com/movies/arisan-2003/,0.4166666666666667,1
+black-box-diaries,Black Box Diaries,2024,2020,21,Shiori Ito,Documentary,85.0,https://celluloidscore.com/movies/black-box-diaries/,0.16666666666666669,1
+burning-2018,Burning,2018,2010,21,Lee Chang-dong,"Drama, Mystery",85.0,https://celluloidscore.com/movies/burning-2018/,0.35000000000000003,1
+central-station-1998,Central Station,1998,1990,20,Walter Salles,Drama,85.0,https://celluloidscore.com/movies/central-station-1998/,0.3333333333333333,1
+chicken-for-linda,Chicken for Linda!,2023,2020,21,Chiara Malta and Sébastien Laudenbach,"Animation, Comedy",85.0,https://celluloidscore.com/movies/chicken-for-linda/,0.16826923076923073,1
+cover-up-2025,Cover-Up,2025,2020,21,Laura Poitras & Mark Obenhaus,Documentary,85.0,https://celluloidscore.com/movies/cover-up-2025/,0.10416666666666667,1
+downfall-2004,Downfall,2004,2000,21,Oliver Hirschbiegel,"War, History",85.0,https://celluloidscore.com/movies/downfall-2004/,0.03571428571428571,1
+dune-part-two-2024,Dune: Part Two,2024,2020,21,Denis Villeneuve,"Sci-Fi, Adventure",85.0,https://celluloidscore.com/movies/dune-part-two-2024/,0.4166666666666667,1
+godzilla-minus-one-2023,Godzilla Minus One,2023,2020,21,Takashi Yamazaki,"Action, Drama",85.0,https://celluloidscore.com/movies/godzilla-minus-one-2023/,0.21000000000000002,1
+gomorrah-2008,Gomorrah,2008,2000,21,Matteo Garrone,"Crime, Drama",85.0,https://celluloidscore.com/movies/gomorrah-2008/,0.5,1
+goodfellas-1990,GoodFellas,1990,1990,20,Martin Scorsese,"Drama, Crime",85.0,https://celluloidscore.com/movies/goodfellas-1990/,-0.05694444444444444,1
+harakiri-1962,Harakiri,1962,1960,20,Masaki Kobayashi,"Action, Drama",85.0,https://celluloidscore.com/movies/harakiri-1962/,0.6666666666666666,1
+hero-2002,Hero,2002,2000,21,Zhang Yimou,"Action, Drama",85.0,https://celluloidscore.com/movies/hero-2002/,0.5625,1
+interstellar-2014,Interstellar,2014,2010,21,Christopher Nolan,"Adventure, Drama",85.0,https://celluloidscore.com/movies/interstellar-2014/,0.3333333333333333,1
+it-s-a-wonderful-life-1946,It's a Wonderful Life,1946,1940,20,Frank Capra,"Drama, Family",85.0,https://celluloidscore.com/movies/it-s-a-wonderful-life-1946/,0.43333333333333335,1
+memoir-of-a-snail,Memoir of a Snail,2024,2020,21,Adam Elliot,"Animation, Drama",85.0,https://celluloidscore.com/movies/memoir-of-a-snail/,0.27499999999999997,1
+miracle-in-cell-no-7-2019,Miracle in Cell No. 7,2019,2010,21,Mehmet Ada Öztekin,"Drama, Comedy",85.0,https://celluloidscore.com/movies/miracle-in-cell-no-7-2019/,0.1333333333333333,1
+naga-bonar-1987,Naga Bonar,1987,1980,20,M.T. Risyaf,"Comedy, War",85.0,https://celluloidscore.com/movies/naga-bonar-1987/,0.41944444444444445,1
+no-other-choice,No Other Choice,2025,2020,21,Park Chan-wook,"Thriller, Comedy",85.0,https://celluloidscore.com/movies/no-other-choice/,0.0050000000000000044,1
+one-flew-over-the-cuckoo-s-nest-1975,One Flew Over the Cuckoo's Nest,1975,1970,20,Miloš Forman,Drama,85.0,https://celluloidscore.com/movies/one-flew-over-the-cuckoo-s-nest-1975/,0.00714285714285715,1
+pain-and-glory-2019,Pain and Glory,2019,2010,21,Pedro Almodóvar,Drama,85.0,https://celluloidscore.com/movies/pain-and-glory-2019/,0.125,1
+princess-mononoke-1997,Princess Mononoke,1997,1990,20,Hayao Miyazaki,"Animation, Fantasy",85.0,https://celluloidscore.com/movies/princess-mononoke-1997/,0.13933333333333334,1
+rrr-2022,RRR,2022,2020,21,S. S. Rajamouli,"Action, Drama",85.0,https://celluloidscore.com/movies/rrr-2022/,0.43333333333333335,1
+saving-private-ryan-1998,Saving Private Ryan,1998,1990,20,Steven Spielberg,"War, Drama",85.0,https://celluloidscore.com/movies/saving-private-ryan-1998/,-0.02291666666666667,1
+sing-sing,Sing Sing,2023,2020,21,Greg Kwedar,Drama,85.0,https://celluloidscore.com/movies/sing-sing/,0.425,1
+souleymanes-story,Souleymane's Story,2024,2020,21,Boris Lojkine,Drama,85.0,https://celluloidscore.com/movies/souleymanes-story/,0.1761904761904762,1
+talk-to-her-2002,Talk to Her,2002,2000,21,Pedro Almodóvar,"Drama, Romance",85.0,https://celluloidscore.com/movies/talk-to-her-2002/,-0.11333333333333333,1
+terminator-2-judgment-day-1991,Terminator 2: Judgment Day,1991,1990,20,James Cameron,"Action, Thriller",85.0,https://celluloidscore.com/movies/terminator-2-judgment-day-1991/,0.13000000000000003,1
+the-bridge-on-the-river-kwai-1957,The Bridge on the River Kwai,1957,1950,20,David Lean,"War, Drama",85.0,https://celluloidscore.com/movies/the-bridge-on-the-river-kwai-1957/,0.65,1
+the-empire-strikes-back-1980,The Empire Strikes Back,1980,1980,20,Irvin Kershner,"Adventure, Action",85.0,https://celluloidscore.com/movies/the-empire-strikes-back-1980/,0.2891666666666666,1
+the-green-mile-1999,The Green Mile,1999,1990,20,Frank Darabont,"Fantasy, Drama",85.0,https://celluloidscore.com/movies/the-green-mile-1999/,0.475,1
+the-silence-of-the-lambs-1991,The Silence of the Lambs,1991,1990,20,Jonathan Demme,"Crime, Thriller",85.0,https://celluloidscore.com/movies/the-silence-of-the-lambs-1991/,0.20208333333333334,1
+wallace-and-gromit-vengeance-most-fowl,Wallace & Gromit: Vengeance Most Fowl,2024,2020,21,Nick Park & Merlin Crossingham,Animation,85.0,https://celluloidscore.com/movies/wallace-and-gromit-vengeance-most-fowl/,0.25,1
+y-tu-mama-tambien-2001,Y Tu Mamá También,2001,2000,21,Alfonso Cuarón,"Drama, Comedy",85.0,https://celluloidscore.com/movies/y-tu-mama-tambien-2001/,0.325,1
+a-touch-of-zen-1970,A Touch of Zen,1970,1970,20,King Hu,"Action, Adventure",84.0,https://celluloidscore.com/movies/a-touch-of-zen-1970/,-0.012500000000000011,1
+aquarius-2016,Aquarius,2016,2010,21,Kleber Mendonça Filho,Drama,84.0,https://celluloidscore.com/movies/aquarius-2016/,0.65,1
+birdman-2014,Birdman,2014,2010,21,Alejandro G. Iñárritu,"Drama, Comedy",84.0,https://celluloidscore.com/movies/birdman-2014/,0.19999999999999998,1
+blue-is-the-warmest-color-2013,Blue Is the Warmest Color,2013,2010,21,Abdellatif Kechiche,"Romance, Drama",84.0,https://celluloidscore.com/movies/blue-is-the-warmest-color-2013/,0.3666666666666667,1
+casino-royale-2006,Casino Royale,2006,2000,21,Martin Campbell,"Action, Thriller",84.0,https://celluloidscore.com/movies/casino-royale-2006/,0.5836734693877552,1
+familiar-touch,Familiar Touch,2024,2020,21,Sarah Friedland,Drama,84.0,https://celluloidscore.com/movies/familiar-touch/,0.15000000000000002,1
+fight-club-1999,Fight Club,1999,1990,20,David Fincher,"Drama, Thriller",84.0,https://celluloidscore.com/movies/fight-club-1999/,0.075,1
+ghostlight-2024,Ghostlight,2024,2020,21,Kelly O'Sullivan & Alex Thompson,"Horror, Drama",84.0,https://celluloidscore.com/movies/ghostlight-2024/,0.0875,1
+house-of-hummingbird-2019,House of Hummingbird,2019,2010,21,Kim Bora,Drama,84.0,https://celluloidscore.com/movies/house-of-hummingbird-2019/,0.0625,1
+how-to-make-millions-before-grandma-dies-2024,How to Make Millions Before Grandma Dies,2024,2020,21,Pat Boonnitipat,"Drama, Comedy",84.0,https://celluloidscore.com/movies/how-to-make-millions-before-grandma-dies-2024/,0.26999999999999996,1
+mustang-2015,Mustang,2015,2010,21,Deniz Gamze Ergüven,Drama,84.0,https://celluloidscore.com/movies/mustang-2015/,0.5166666666666667,1
+my-fathers-shadow,My Father's Shadow,2025,2020,21,Akinola Davies Jr.,"Drama, Family",84.0,https://celluloidscore.com/movies/my-fathers-shadow/,0.5875,1
+once-upon-a-time-in-anatolia-2011,Once Upon a Time in Anatolia,2011,2010,21,Nuri Bilge Ceylan,"Drama, Crime",84.0,https://celluloidscore.com/movies/once-upon-a-time-in-anatolia-2011/,0.525,1
+police-story-1985,Police Story,1985,1980,20,Jackie Chan,"Action, Crime",84.0,https://celluloidscore.com/movies/police-story-1985/,0.290625,1
+the-36th-chamber-of-shaolin-1978,The 36th Chamber of Shaolin,1978,1970,20,Lau Kar-leung,"Action, Adventure",84.0,https://celluloidscore.com/movies/the-36th-chamber-of-shaolin-1978/,0.25,1
+the-brutalist,The Brutalist,2024,2020,21,Brady Corbet,Drama,84.0,https://celluloidscore.com/movies/the-brutalist/,0.10555555555555557,1
+the-chaser-2008,The Chaser,2008,2000,21,Na Hong-jin,"Crime, Thriller",84.0,https://celluloidscore.com/movies/the-chaser-2008/,0.0,1
+the-great-beauty-2013,The Great Beauty,2013,2010,21,Paolo Sorrentino,Drama,84.0,https://celluloidscore.com/movies/the-great-beauty-2013/,0.20833333333333334,1
+trainspotting-1996,Trainspotting,1996,1990,20,Danny Boyle,"Drama, Crime",84.0,https://celluloidscore.com/movies/trainspotting-1996/,-0.21125,1
+uncut-gems-2019,Uncut Gems,2019,2010,21,Josh Safdie & Benny Safdie,"Drama, Thriller",84.0,https://celluloidscore.com/movies/uncut-gems-2019/,0.16666666666666666,1
+uzak-2002,Distant,2002,2000,21,Nuri Bilge Ceylan,Drama,84.0,https://celluloidscore.com/movies/uzak-2002/,0.07499999999999998,1
+winter-sleep-2014,Winter Sleep,2014,2010,21,Nuri Bilge Ceylan,Drama,84.0,https://celluloidscore.com/movies/winter-sleep-2014/,0.175,1
+1917-2019,1917,2019,2010,21,Sam Mendes,"War, Drama",83.0,https://celluloidscore.com/movies/1917-2019/,0.58,1
+akira-1988,Akira,1988,1980,20,Katsuhiro Otomo,"Animation, Sci-Fi",83.0,https://celluloidscore.com/movies/akira-1988/,0.41,1
+alien-1979,Alien,1979,1970,20,Ridley Scott,"Horror, Sci-Fi",83.0,https://celluloidscore.com/movies/alien-1979/,-0.16666666666666666,1
+american-history-x-1998,American History X,1998,1990,20,Tony Kaye,Drama,83.0,https://celluloidscore.com/movies/american-history-x-1998/,0.225,1
+baahubali-2-2017,Baahubali 2: The Conclusion,2017,2010,21,S. S. Rajamouli,"Action, Fantasy",83.0,https://celluloidscore.com/movies/baahubali-2-2017/,0.1625,1
+back-to-the-future-1985,Back to the Future,1985,1980,20,Robert Zemeckis,"Adventure, Comedy",83.0,https://celluloidscore.com/movies/back-to-the-future-1985/,0.2333333333333333,1
+bacurau-2019,Bacurau,2019,2010,21,Kleber Mendonça Filho & Juliano Dornelles,"Action, Thriller",83.0,https://celluloidscore.com/movies/bacurau-2019/,0.09791666666666665,1
+casablanca-1943,Casablanca,1943,1940,20,Michael Curtiz,"Drama, Romance",83.0,https://celluloidscore.com/movies/casablanca-1943/,0.5166666666666666,1
+city-lights-1931,City Lights,1931,1930,20,Charlie Chaplin,"Comedy, Drama",83.0,https://celluloidscore.com/movies/city-lights-1931/,0.4133333333333333,1
+demon-slayer-mugen-train-2020,Demon Slayer: Mugen Train,2020,2020,21,Haruo Sotozaki,"Animation, Action",83.0,https://celluloidscore.com/movies/demon-slayer-mugen-train-2020/,0.37142857142857144,1
+dilwale-dulhania-le-jayenge-1995,Dilwale Dulhania Le Jayenge,1995,1990,20,Aditya Chopra,"Romance, Drama",83.0,https://celluloidscore.com/movies/dilwale-dulhania-le-jayenge-1995/,0.08333333333333333,1
+django-unchained-2012,Django Unchained,2012,2010,21,Quentin Tarantino,"Drama, Western",83.0,https://celluloidscore.com/movies/django-unchained-2012/,-0.004166666666666666,1
+enter-the-dragon-1973,Enter the Dragon,1973,1970,20,Robert Clouse,Action,83.0,https://celluloidscore.com/movies/enter-the-dragon-1973/,0.27,1
+gangs-of-wasseypur-2012,Gangs of Wasseypur,2012,2010,21,Anurag Kashyap,"Crime, Drama",83.0,https://celluloidscore.com/movies/gangs-of-wasseypur-2012/,-0.025000000000000005,1
+gladiator-2000,Gladiator,2000,2000,20,Ridley Scott,"Action, Drama",83.0,https://celluloidscore.com/movies/gladiator-2000/,0.2875,1
+good-bye-lenin-2003,"Good Bye, Lenin!",2003,2000,21,Wolfgang Becker,"Comedy, Drama",83.0,https://celluloidscore.com/movies/good-bye-lenin-2003/,0.5555555555555555,1
+grave-of-the-fireflies-1988,Grave of the Fireflies,1988,1980,20,Isao Takahata,"Animation, Drama",83.0,https://celluloidscore.com/movies/grave-of-the-fireflies-1988/,0.175,1
+high-and-low-1963,High and Low,1963,1960,20,Akira Kurosawa,"Drama, Crime",83.0,https://celluloidscore.com/movies/high-and-low-1963/,0.10749999999999998,1
+his-three-daughters,His Three Daughters,2023,2020,21,Azazel Jacobs,Drama,83.0,https://celluloidscore.com/movies/his-three-daughters/,0.25000000000000006,1
+inception-2010,Inception,2010,2010,21,Christopher Nolan,"Action, Sci-Fi",83.0,https://celluloidscore.com/movies/inception-2010/,0.5499999999999999,1
+john-wick-chapter-4-2023,John Wick: Chapter 4,2023,2020,21,Chad Stahelski,"Action, Thriller",83.0,https://celluloidscore.com/movies/john-wick-chapter-4-2023/,0.32,1
+joyland-2022,Joyland,2022,2020,21,Saim Sadiq,"Drama, Romance",83.0,https://celluloidscore.com/movies/joyland-2022/,0.0,1
+leon-the-professional-1994,Léon: The Professional,1994,1990,20,Luc Besson,"Crime, Drama",83.0,https://celluloidscore.com/movies/leon-the-professional-1994/,0.10972222222222223,1
+like-water-for-chocolate-1992,Like Water for Chocolate,1992,1990,20,Alfonso Arau,"Romance, Drama",83.0,https://celluloidscore.com/movies/like-water-for-chocolate-1992/,0.31999999999999995,1
+little-amelie-or-the-character-of-rain,Little Amélie or the Character of Rain,2025,2020,21,Maïlys Vallade & Liane-cho Han,Animation,83.0,https://celluloidscore.com/movies/little-amelie-or-the-character-of-rain/,0.37916666666666665,1
+modern-times-1936,Modern Times,1936,1930,20,Charlie Chaplin,"Comedy, Drama",83.0,https://celluloidscore.com/movies/modern-times-1936/,0.49000000000000005,1
+oldboy-2003,Oldboy,2003,2000,21,Park Chan-wook,"Thriller, Action",83.0,https://celluloidscore.com/movies/oldboy-2003/,-0.002777777777777768,1
+once-upon-a-time-in-the-west-1968,Once Upon a Time in the West,1968,1960,20,Sergio Leone,"Drama, Western",83.0,https://celluloidscore.com/movies/once-upon-a-time-in-the-west-1968/,0.33,1
+porcelain-war-2024,Porcelain War,2024,2020,21,Brendan Bellomo & Slava Leontyev,Documentary,83.0,https://celluloidscore.com/movies/porcelain-war-2024/,0.6166666666666667,1
+psycho-1960,Psycho,1960,1960,20,Alfred Hitchcock,"Horror, Thriller",83.0,https://celluloidscore.com/movies/psycho-1960/,0.2,1
+se7en-1995,Se7en,1995,1990,20,David Fincher,"Crime, Mystery",83.0,https://celluloidscore.com/movies/se7en-1995/,0.08750000000000001,1
+shaun-of-the-dead-2004,Shaun of the Dead,2004,2000,21,Edgar Wright,"Comedy, Horror",83.0,https://celluloidscore.com/movies/shaun-of-the-dead-2004/,1.0,1
+sin-nombre-2009,Sin Nombre,2009,2000,21,Cary Joji Fukunaga,"Crime, Drama",83.0,https://celluloidscore.com/movies/sin-nombre-2009/,0.3966666666666667,1
+skyfall-2012,Skyfall,2012,2010,21,Sam Mendes,"Action, Thriller",83.0,https://celluloidscore.com/movies/skyfall-2012/,0.5371428571428571,1
+sound-of-falling,Sound of Falling,2025,2020,21,Mascha Schilinski,Drama,83.0,https://celluloidscore.com/movies/sound-of-falling/,-0.1,1
+spider-man-across-the-spider-verse-2023,Spider-Man: Across the Spider-Verse,2023,2020,21,Kemp Powers & Justin K. Thompson & Joaquim Dos Santos,"Animation, Action",83.0,https://celluloidscore.com/movies/spider-man-across-the-spider-verse-2023/,0.4125,1
+the-departed-2006,The Departed,2006,2000,21,Martin Scorsese,"Drama, Thriller",83.0,https://celluloidscore.com/movies/the-departed-2006/,0.12500000000000003,1
+the-lion-king-1994,The Lion King,1994,1990,20,Roger Allers & Rob Minkoff,"Animation, Family",83.0,https://celluloidscore.com/movies/the-lion-king-1994/,0.9,1
+the-matrix-1999,The Matrix,1999,1990,20,Lana Wachowski & Lilly Wachowski,"Sci-Fi, Action",83.0,https://celluloidscore.com/movies/the-matrix-1999/,0.2,1
+the-perfect-neighbor-2025,The Perfect Neighbor,2025,2020,21,Geeta Gandbhir,Drama,83.0,https://celluloidscore.com/movies/the-perfect-neighbor-2025/,0.2616666666666666,1
+the-prestige-2006,The Prestige,2006,2000,21,Christopher Nolan,"Drama, Mystery",83.0,https://celluloidscore.com/movies/the-prestige-2006/,0.38,1
+the-second-mother-2015,The Second Mother,2015,2010,21,Anna Muylaert,"Drama, Comedy",83.0,https://celluloidscore.com/movies/the-second-mother-2015/,0.4066666666666666,1
+the-usual-suspects-1995,The Usual Suspects,1995,1990,20,Bryan Singer,"Drama, Crime",83.0,https://celluloidscore.com/movies/the-usual-suspects-1995/,0.11333333333333333,1
+volver-2006,Volver,2006,2000,21,Pedro Almodóvar,"Comedy, Drama",83.0,https://celluloidscore.com/movies/volver-2006/,0.34375,1
+a-real-pain,A Real Pain,2024,2020,21,Jesse Eisenberg,"Comedy, Drama",82.0,https://celluloidscore.com/movies/a-real-pain/,0.14583333333333331,1
+a-useful-ghost-2025,A Useful Ghost,2025,2020,21,Ratchapoom Boonbunchachoke,"Comedy, Drama",82.0,https://celluloidscore.com/movies/a-useful-ghost-2025/,0.17013888888888887,1
+amelie-2001,Amélie,2001,2000,21,Jean-Pierre Jeunet,"Romance, Comedy",82.0,https://celluloidscore.com/movies/amelie-2001/,0.5,1
+andhadhun-2018,Andhadhun,2018,2010,21,Sriram Raghavan,"Thriller, Comedy",82.0,https://celluloidscore.com/movies/andhadhun-2018/,0.15208333333333332,1
+ayla-2017,Ayla,2017,2010,21,Can Ulkay,"Drama, War",82.0,https://celluloidscore.com/movies/ayla-2017/,0.4000000000000001,1
+bad-genius-2017,Bad Genius,2017,2010,21,Nattawut Poonpiriya,"Thriller, Drama",82.0,https://celluloidscore.com/movies/bad-genius-2017/,0.39999999999999997,1
+cell-211-2009,Cell 211,2009,2000,21,Daniel Monzón,"Thriller, Drama",82.0,https://celluloidscore.com/movies/cell-211-2009/,0.2777777777777778,1
+decision-to-leave-2022,Decision to Leave,2022,2020,21,Park Chan-wook,"Romance, Thriller",82.0,https://celluloidscore.com/movies/decision-to-leave-2022/,0.7,1
+from-ground-zero,From Ground Zero,2024,2020,21,Reema Mahmoud,Drama,82.0,https://celluloidscore.com/movies/from-ground-zero/,-1.586032892321652e-17,1
+harry-potter-and-the-prisoner-of-azkaban-2004,Harry Potter and the Prisoner of Azkaban,2004,2000,21,Alfonso Cuarón,"Adventure, Fantasy",82.0,https://celluloidscore.com/movies/harry-potter-and-the-prisoner-of-azkaban-2004/,0.564625850340136,1
+ikiru-1952,Ikiru,1952,1950,20,Akira Kurosawa,Drama,82.0,https://celluloidscore.com/movies/ikiru-1952/,0.012500000000000011,1
+kill-bill-vol-2-2004,Kill Bill: Vol. 2,2004,2000,21,Quentin Tarantino,"Action, Crime",82.0,https://celluloidscore.com/movies/kill-bill-vol-2-2004/,-0.029166666666666664,1
+kung-fu-hustle-2004,Kung Fu Hustle,2004,2000,21,Stephen Chow,"Comedy, Action",82.0,https://celluloidscore.com/movies/kung-fu-hustle-2004/,0.525,1
+lagaan-2001,Lagaan,2001,2000,21,Ashutosh Gowariker,"Drama, Sport",82.0,https://celluloidscore.com/movies/lagaan-2001/,0.29375,1
+marlee-matlin-not-alone-anymore,Marlee Matlin: Not Alone Anymore,2025,2020,21,Shoshannah Stern,Documentary,82.0,https://celluloidscore.com/movies/marlee-matlin-not-alone-anymore/,0.17678571428571427,1
+nightcrawler-2014,Nightcrawler,2014,2010,21,Dan Gilroy,"Crime, Drama",82.0,https://celluloidscore.com/movies/nightcrawler-2014/,0.4166666666666667,1
+on-becoming-a-guinea-fowl,On Becoming a Guinea Fowl,2024,2020,21,Rungano Nyoni,Drama,82.0,https://celluloidscore.com/movies/on-becoming-a-guinea-fowl/,-0.13333333333333333,1
+pixote-1980,Pixote,1980,1980,20,Héctor Babenco,"Crime, Drama",82.0,https://celluloidscore.com/movies/pixote-1980/,0.11666666666666668,1
+run-lola-run-1998,Run Lola Run,1998,1990,20,Tom Tykwer,"Action, Thriller",82.0,https://celluloidscore.com/movies/run-lola-run-1998/,0.365,1
+small-things-like-these-2024,Small Things Like These,2024,2020,21,Tim Mielants,Drama,82.0,https://celluloidscore.com/movies/small-things-like-these-2024/,0.05416666666666664,1
+the-legend-of-maula-jatt-2022,The Legend of Maula Jatt,2022,2020,21,Bilal Lashari,"Action, Drama",82.0,https://celluloidscore.com/movies/the-legend-of-maula-jatt-2022/,0.18333333333333335,1
+the-promised-land-2023,The Promised Land,2023,2020,21,Nikolaj Arcel,Drama,82.0,https://celluloidscore.com/movies/the-promised-land-2023/,0.1953125,1
+the-white-ribbon-2009,The White Ribbon,2009,2000,21,Michael Haneke,"Drama, Mystery",82.0,https://celluloidscore.com/movies/the-white-ribbon-2009/,0.16666666666666666,1
+12th-fail-2023,12th Fail,2023,2020,21,Vidhu Vinod Chopra,Drama,81.0,https://celluloidscore.com/movies/12th-fail-2023/,1.0,1
+abang-adik-2023,Abang Adik,2023,2020,21,Jin Ong,Drama,81.0,https://celluloidscore.com/movies/abang-adik-2023/,0.37666666666666676,1
+aile-arasinda-2017,Aile Arasında,2017,2010,21,Ozan Açıktan,Comedy,81.0,https://celluloidscore.com/movies/aile-arasinda-2017/,0.16647727272727272,1
+all-quiet-on-the-western-front-2022,All Quiet on the Western Front,2022,2020,21,Edward Berger,"War, Drama",81.0,https://celluloidscore.com/movies/all-quiet-on-the-western-front-2022/,0.2777777777777778,1
+all-thats-left-of-you-2025,All That's Left of You,2025,2020,21,Cherien Dabis,Drama,81.0,https://celluloidscore.com/movies/all-thats-left-of-you-2025/,0.375,1
+better-days-2019,Better Days,2019,2010,21,Derek Tsang,"Drama, Romance",81.0,https://celluloidscore.com/movies/better-days-2019/,0.175,1
+black-orpheus-1959,Black Orpheus,1959,1950,20,Marcel Camus,"Romance, Drama",81.0,https://celluloidscore.com/movies/black-orpheus-1959/,0.65,1
+broker-2022,Broker,2022,2020,21,Hirokazu Kore-eda,Drama,81.0,https://celluloidscore.com/movies/broker-2022/,0.525,1
+caught-by-the-tides,Caught by the Tides,2024,2020,21,Jia Zhangke,Drama,81.0,https://celluloidscore.com/movies/caught-by-the-tides/,0.1830357142857143,1
+conclave-2024,Conclave,2024,2020,21,Edward Berger,"Drama, Thriller",81.0,https://celluloidscore.com/movies/conclave-2024/,0.15,1
+eephus,Eephus,2024,2020,21,Carson Lund,Drama,81.0,https://celluloidscore.com/movies/eephus/,0.16666666666666666,1
+face-off-1997,Face/Off,1997,1990,20,John Woo,"Action, Crime",81.0,https://celluloidscore.com/movies/face-off-1997/,0.016666666666666666,1
+forrest-gump-1994,Forrest Gump,1994,1990,20,Robert Zemeckis,"Drama, Romance",81.0,https://celluloidscore.com/movies/forrest-gump-1994/,0.34500000000000003,1
+gone-girl-2014,Gone Girl,2014,2010,21,David Fincher,"Mystery, Thriller",81.0,https://celluloidscore.com/movies/gone-girl-2014/,0.20357142857142854,1
+good-one,Good One,2024,2020,21,India Donaldson,Drama,81.0,https://celluloidscore.com/movies/good-one/,-0.004166666666666659,1
+holy-cow-2024,Holy Cow,2024,2020,21,Louise Courvoisier,Drama,81.0,https://celluloidscore.com/movies/holy-cow-2024/,0.17499999999999996,1
+its-never-over-jeff-buckley,"It's Never Over, Jeff Buckley",2025,2020,21,Amy Berg,Documentary,81.0,https://celluloidscore.com/movies/its-never-over-jeff-buckley/,0.0634920634920635,1
+k-g-f-chapter-2-2022,K.G.F: Chapter 2,2022,2020,21,Prashanth Neel,"Action, Thriller",81.0,https://celluloidscore.com/movies/k-g-f-chapter-2-2022/,-0.4,1
+lady-vengeance-2005,Lady Vengeance,2005,2000,21,Park Chan-wook,"Drama, Thriller",81.0,https://celluloidscore.com/movies/lady-vengeance-2005/,0.16666666666666666,1
+left-handed-girl,Left-Handed Girl,2025,2020,21,Shih-Ching Tsou,Drama,81.0,https://celluloidscore.com/movies/left-handed-girl/,0.013939393939393946,1
+nowhere-special,Nowhere Special,2020,2020,21,Uberto Pasolini,Drama,81.0,https://celluloidscore.com/movies/nowhere-special/,0.3,1
+project-a-1983,Project A,1983,1980,20,Jackie Chan,"Action, Adventure",81.0,https://celluloidscore.com/movies/project-a-1983/,0.30000000000000004,1
+queen-2013,Queen,2013,2010,21,Vikas Bahl,"Comedy, Drama",81.0,https://celluloidscore.com/movies/queen-2013/,0.3916666666666666,1
+rurouni-kenshin-the-beginning-2021,Rurouni Kenshin: The Beginning,2021,2020,21,Keishi Otomo,"Action, Adventure",81.0,https://celluloidscore.com/movies/rurouni-kenshin-the-beginning-2021/,0.19285714285714287,1
+rurouni-kenshin-the-legend-ends-2014,Rurouni Kenshin Part III: The Legend Ends,2014,2010,21,Keishi Otomo,"Action, Adventure",81.0,https://celluloidscore.com/movies/rurouni-kenshin-the-legend-ends-2014/,0.4583333333333333,1
+syndromes-and-a-century-2006,Syndromes and a Century,2006,2000,21,Apichatpong Weerasethakul,"Drama, Romance",81.0,https://celluloidscore.com/movies/syndromes-and-a-century-2006/,0.04999999999999999,1
+the-goldman-case,The Goldman Case,2023,2020,21,Cédric Kahn,Drama,81.0,https://celluloidscore.com/movies/the-goldman-case/,0.3392857142857143,1
+the-host-2006,The Host,2006,2000,21,Bong Joon Ho,"Horror, Sci-Fi",81.0,https://celluloidscore.com/movies/the-host-2006/,0.5,1
+titanic-1997,Titanic,1997,1990,20,James Cameron,"Romance, Drama",81.0,https://celluloidscore.com/movies/titanic-1997/,0.06190476190476189,1
+to-a-land-unknown,To a Land Unknown,2024,2020,21,Mahdi Fleifel,Drama,81.0,https://celluloidscore.com/movies/to-a-land-unknown/,0.45666666666666667,1
+train-to-busan-2016,Train to Busan,2016,2010,21,Yeon Sang-ho,"Horror, Action",81.0,https://celluloidscore.com/movies/train-to-busan-2016/,0.3666666666666667,1
+tropical-malady-2004,Tropical Malady,2004,2000,21,Apichatpong Weerasethakul,"Drama, Romance",81.0,https://celluloidscore.com/movies/tropical-malady-2004/,-0.006944444444444452,1
+vikram-2022,Vikram,2022,2020,21,Lokesh Kanagaraj,"Action, Crime",81.0,https://celluloidscore.com/movies/vikram-2022/,0.22000000000000003,1
+autobiography-2022,Autobiography,2022,2020,21,Makbul Mubarak,"Thriller, Drama",80.0,https://celluloidscore.com/movies/autobiography-2022/,0.175,1
+crows-are-white-2022,Crows Are White,2022,2020,21,Ahsen Nadeem,Documentary,80.0,https://celluloidscore.com/movies/crows-are-white-2022/,0.15714285714285717,1
+hit-man-2024,Hit Man,2024,2020,21,Richard Linklater,"Comedy, Romance",80.0,https://celluloidscore.com/movies/hit-man-2024/,0.3380952380952381,1
+howl-s-moving-castle-2004,Howl's Moving Castle,2004,2000,21,Hayao Miyazaki,"Fantasy, Animation",80.0,https://celluloidscore.com/movies/howl-s-moving-castle-2004/,0.2555555555555556,1
+k-g-f-chapter-1-2018,K.G.F: Chapter 1,2018,2010,21,Prashanth Neel,"Action, Thriller",80.0,https://celluloidscore.com/movies/k-g-f-chapter-1-2018/,0.033333333333333326,1
+khamosh-pani-2003,Khamosh Pani,2003,2000,21,Sabiha Sumar,Drama,80.0,https://celluloidscore.com/movies/khamosh-pani-2003/,0.0625,1
+klondike-2022,Klondike,2022,2020,21,Maryna Er Gorbach,"Drama, War",80.0,https://celluloidscore.com/movies/klondike-2022/,0.07142857142857142,1
+look-back-2024,Look Back,2024,2020,21,Kiyotaka Oshiyama,"Animation, Drama",80.0,https://celluloidscore.com/movies/look-back-2024/,0.225,1
+manjummel-boys-2024,Manjummel Boys,2024,2020,21,Chidambaram,"Adventure, Thriller",80.0,https://celluloidscore.com/movies/manjummel-boys-2024/,-0.20512820512820512,1
+ne-zha-2-2025,Ne Zha 2,2025,2020,21,Jiaozi,"Animation, Fantasy",80.0,https://celluloidscore.com/movies/ne-zha-2-2025/,0.36562500000000003,1
+nefes-vatan-sagolsun-2009,Nefes: Vatan Sağolsun,2009,2000,21,Levent Semerci,"War, Drama",80.0,https://celluloidscore.com/movies/nefes-vatan-sagolsun-2009/,0.611111111111111,1
+rurouni-kenshin-kyoto-inferno-2014,Rurouni Kenshin Part II: Kyoto Inferno,2014,2010,21,Keishi Otomo,"Action, Adventure",80.0,https://celluloidscore.com/movies/rurouni-kenshin-kyoto-inferno-2014/,0.51,1
+secret-mall-apartment,Secret Mall Apartment,2024,2020,21,Jeremy Workman,Documentary,80.0,https://celluloidscore.com/movies/secret-mall-apartment/,0.35000000000000003,1
+the-sea-inside-2004,The Sea Inside,2004,2000,21,Alejandro Amenábar,"Drama, Biography",80.0,https://celluloidscore.com/movies/the-sea-inside-2004/,0.25833333333333336,1
+the-seen-and-unseen-2017,The Seen and Unseen,2018,2010,21,Kamila Andini,Drama,80.0,https://celluloidscore.com/movies/the-seen-and-unseen-2017/,0.36499999999999994,1
+thelma-2024,Thelma,2024,2020,21,Josh Margolin,Drama,80.0,https://celluloidscore.com/movies/thelma-2024/,0.44999999999999996,1
+victoria-2015,Victoria,2015,2010,21,Sebastian Schipper,"Crime, Thriller",80.0,https://celluloidscore.com/movies/victoria-2015/,0.09166666666666666,1
+20th-century-girl-2022,20th Century Girl,2022,2020,21,Bang Woo-ri,"Romance, Drama",79.0,https://celluloidscore.com/movies/20th-century-girl-2022/,0.42500000000000004,1
+aisha-2022,Aisha,2022,2020,21,Frank Berry,Drama,79.0,https://celluloidscore.com/movies/aisha-2022/,0.47500000000000003,1
+batman-begins-2005,Batman Begins,2005,2000,21,Christopher Nolan,"Drama, Crime",79.0,https://celluloidscore.com/movies/batman-begins-2005/,0.575,1
+brothers-keeper-2021,Brother's Keeper,2021,2020,21,Ferit Karahan,Drama,79.0,https://celluloidscore.com/movies/brothers-keeper-2021/,0.6666666666666666,1
+cake-2018,Cake,2018,2010,21,Asim Abbasi,"Drama, Family",79.0,https://celluloidscore.com/movies/cake-2018/,0.2416666666666667,1
+come-drink-with-me-1966,Come Drink with Me,1966,1960,20,King Hu,"Action, Adventure",79.0,https://celluloidscore.com/movies/come-drink-with-me-1966/,0.20555555555555552,1
+my-neighbor-totoro-1988,My Neighbor Totoro,1988,1980,20,Hayao Miyazaki,"Fantasy, Animation",79.0,https://celluloidscore.com/movies/my-neighbor-totoro-1988/,-0.016666666666666684,1
+once-upon-a-time-in-china-1991,Once Upon a Time in China,1991,1990,20,Tsui Hark,"Action, Drama",79.0,https://celluloidscore.com/movies/once-upon-a-time-in-china-1991/,0.515625,1
+the-motorcycle-diaries-2004,The Motorcycle Diaries,2004,2000,21,Walter Salles,"Biography, Drama",79.0,https://celluloidscore.com/movies/the-motorcycle-diaries-2004/,0.1708333333333333,1
+the-orphanage-2007,The Orphanage,2007,2000,21,Juan Antonio Bayona,"Horror, Drama",79.0,https://celluloidscore.com/movies/the-orphanage-2007/,0.125,1
+the-others-2001,The Others,2001,2000,21,Alejandro Amenábar,"Horror, Thriller",79.0,https://celluloidscore.com/movies/the-others-2001/,0.34249999999999997,1
+the-plague-2025,The Plague,2025,2020,21,Charlie Polinger,Drama,79.0,https://celluloidscore.com/movies/the-plague-2025/,0.15555555555555556,1
+the-substance,The Substance,2024,2020,21,Coralie Fargeat,"Horror, Sci-Fi",79.0,https://celluloidscore.com/movies/the-substance/,0.03888888888888887,1
+28-days-later-2002,28 Days Later,2002,2000,21,Danny Boyle,"Horror, Thriller",78.0,https://celluloidscore.com/movies/28-days-later-2002/,0.0893939393939394,1
+baahubali-the-beginning-2015,Baahubali: The Beginning,2015,2010,21,S. S. Rajamouli,"Action, Drama",78.0,https://celluloidscore.com/movies/baahubali-the-beginning-2015/,0.14166666666666666,1
+becoming-human-2025,Becoming Human,2025,2020,21,Polen Ly,"Fantasy, Drama",78.0,https://celluloidscore.com/movies/becoming-human-2025/,0.13333333333333333,1
+before-now-and-then-2022,"Before, Now & Then",2022,2020,21,Kamila Andini,Drama,78.0,https://celluloidscore.com/movies/before-now-and-then-2022/,0.3541666666666667,1
+champions-of-the-golden-valley-2024,Champions of the Golden Valley,2024,2020,21,Ben Sturgulewski,"Documentary, Adventure",78.0,https://celluloidscore.com/movies/champions-of-the-golden-valley-2024/,0.44000000000000006,1
+drunken-master-1978,Drunken Master,1978,1970,20,Yuen Woo-ping,"Action, Comedy",78.0,https://celluloidscore.com/movies/drunken-master-1978/,0.11880341880341881,1
+impetigore-2019,Impetigore,2019,2010,21,Joko Anwar,"Horror, Thriller",78.0,https://celluloidscore.com/movies/impetigore-2019/,0.12222222222222223,1
+in-the-land-of-brothers-2024,In the Land of Brothers,2024,2020,21,Raha Amirfazli & Alireza Ghasemi,Drama,78.0,https://celluloidscore.com/movies/in-the-land-of-brothers-2024/,0.45833333333333337,1
+iron-monkey-1993,Iron Monkey,1993,1990,20,Yuen Woo-ping,"Action, Crime",78.0,https://celluloidscore.com/movies/iron-monkey-1993/,0.26607142857142857,1
+life-is-beautiful-1997,Life Is Beautiful,1997,1990,20,Roberto Benigni,"Comedy, Drama",78.0,https://celluloidscore.com/movies/life-is-beautiful-1997/,0.20595238095238097,1
+little-trouble-girls,Little Trouble Girls,2025,2020,21,Urška Djukić,Drama,78.0,https://celluloidscore.com/movies/little-trouble-girls/,0.13333333333333333,1
+premalu-2024,Premalu,2024,2020,21,Girish A. D.,"Romance, Comedy",78.0,https://celluloidscore.com/movies/premalu-2024/,0.2772727272727272,1
+red-cliff-2008,Red Cliff,2008,2000,21,John Woo,"Action, History",78.0,https://celluloidscore.com/movies/red-cliff-2008/,0.18214285714285716,1
+rurouni-kenshin-origins-2012,Rurouni Kenshin Part I: Origins,2012,2010,21,Keishi Otomo,"Action, Adventure",78.0,https://celluloidscore.com/movies/rurouni-kenshin-origins-2012/,0.5952380952380952,1
+rurouni-kenshin-the-final-2021,Rurouni Kenshin: The Final,2021,2020,21,Keishi Otomo,"Action, Adventure",78.0,https://celluloidscore.com/movies/rurouni-kenshin-the-final-2021/,0.32666666666666666,1
+the-breakfast-club-1985,The Breakfast Club,1985,1980,20,John Hughes,"Comedy, Drama",78.0,https://celluloidscore.com/movies/the-breakfast-club-1985/,0.019871794871794874,1
+the-legend-of-drunken-master-1994,The Legend of Drunken Master,1994,1990,20,Lau Kar-leung,"Action, Comedy",78.0,https://celluloidscore.com/movies/the-legend-of-drunken-master-1994/,0.08020833333333334,1
+the-man-from-nowhere-2010,The Man from Nowhere,2010,2010,21,Lee Jeong-beom,"Action, Thriller",78.0,https://celluloidscore.com/movies/the-man-from-nowhere-2010/,0.2826388888888889,1
+the-one-armed-swordsman-1967,The One-Armed Swordsman,1967,1960,20,Chang Cheh,"Action, Drama",78.0,https://celluloidscore.com/movies/the-one-armed-swordsman-1967/,0.11666666666666667,1
+the-raid-2-2014,The Raid 2,2014,2010,21,Gareth Evans,"Action, Crime",78.0,https://celluloidscore.com/movies/the-raid-2-2014/,0.05,1
+three-monkeys-2008,Three Monkeys,2008,2000,21,Nuri Bilge Ceylan,"Drama, Thriller",78.0,https://celluloidscore.com/movies/three-monkeys-2008/,-0.08,1
+wheels-on-meals-1984,Wheels on Meals,1984,1980,20,Sammo Hung Kam-Bo,"Romance, Action",78.0,https://celluloidscore.com/movies/wheels-on-meals-1984/,0.1525,1
+women-talking-2022,Women Talking,2022,2020,21,Sarah Polley,Drama,78.0,https://celluloidscore.com/movies/women-talking-2022/,0.325,1
+a-different-man,A Different Man,2024,2020,21,Aaron Schimberg,"Drama, Thriller",77.0,https://celluloidscore.com/movies/a-different-man/,0.3,1
+a-quiet-place-part-ii-2021,A Quiet Place Part II,2021,2020,21,John Krasinski,"Sci-Fi, Thriller",77.0,https://celluloidscore.com/movies/a-quiet-place-part-ii-2021/,0.65,1
+aisha-cant-fly-away-2025,Aisha Can't Fly Away,2025,2020,21,Morad Mostafa,"Horror, Drama",77.0,https://celluloidscore.com/movies/aisha-cant-fly-away-2025/,0.38666666666666666,1
+angels-wear-white-2017,Angels Wear White,2017,2010,21,Vivian Qu,Drama,77.0,https://celluloidscore.com/movies/angels-wear-white-2017/,0.08333333333333333,1
+climates-2006,Climates,2006,2000,21,Nuri Bilge Ceylan,Drama,77.0,https://celluloidscore.com/movies/climates-2006/,0.16999999999999998,1
+dungeons-and-dragons-honor-among-thieves,Dungeons & Dragons: Honor Among Thieves,2023,2020,21,Jonathan Goldstein and John Francis Daley,"Fantasy, Adventure",77.0,https://celluloidscore.com/movies/dungeons-and-dragons-honor-among-thieves/,0.4166666666666667,1
+five-deadly-venoms-1978,The Five Venoms,1978,1970,20,Chang Cheh,"Action, Drama",77.0,https://celluloidscore.com/movies/five-deadly-venoms-1978/,0.14958333333333335,1
+happyend,Happyend,2024,2020,21,Neo Sora,Drama,77.0,https://celluloidscore.com/movies/happyend/,0.35,1
+harry-potter-and-the-half-blood-prince-2009,Harry Potter and the Half-Blood Prince,2009,2000,21,David Yates,"Adventure, Fantasy",77.0,https://celluloidscore.com/movies/harry-potter-and-the-half-blood-prince-2009/,0.10999999999999999,1
+i-saw-the-devil-2010,I Saw the Devil,2010,2010,21,Kim Jee-woon,"Thriller, Horror",77.0,https://celluloidscore.com/movies/i-saw-the-devil-2010/,0.2916666666666667,1
+imperfect-2019,Imperfect,2019,2010,21,Ernest Prakasa,"Comedy, Drama",77.0,https://celluloidscore.com/movies/imperfect-2019/,0.4875,1
+import-export-2007,Import/Export,2007,2000,21,Ulrich Seidl,Drama,77.0,https://celluloidscore.com/movies/import-export-2007/,-0.175,1
+late-night-with-the-devil,Late Night with the Devil,2023,2020,21,Colin Cairnes & Cameron Cairnes,Horror,77.0,https://celluloidscore.com/movies/late-night-with-the-devil/,0.05,1
+marry-my-dead-body-2023,Marry My Dead Body,2023,2020,21,Cheng Wei-hao,"Comedy, Mystery",77.0,https://celluloidscore.com/movies/marry-my-dead-body-2023/,0.5062500000000001,1
+megadoc,Megadoc,2025,2020,21,Mike Figgis,Documentary,77.0,https://celluloidscore.com/movies/megadoc/,0.033333333333333326,1
+pop-aye-2017,Pop Aye,2017,2010,21,Kirsten Tan,Drama,77.0,https://celluloidscore.com/movies/pop-aye-2017/,-0.21666666666666667,1
+seeking-haven-for-mr-rambo-2025,Seeking Haven for Mr. Rambo,2025,2020,21,Khaled Mansour,"Thriller, Drama",77.0,https://celluloidscore.com/movies/seeking-haven-for-mr-rambo-2025/,-0.275,1
+shaolin-soccer-2001,Shaolin Soccer,2001,2000,21,Stephen Chow,"Action, Comedy",77.0,https://celluloidscore.com/movies/shaolin-soccer-2001/,-0.3333333333333333,1
+taare-zameen-par-2007,Taare Zameen Par,2007,2000,21,Aamir Khan,Drama,77.0,https://celluloidscore.com/movies/taare-zameen-par-2007/,0.16944444444444443,1
+the-skin-i-live-in-2011,The Skin I Live In,2011,2010,21,Pedro Almodóvar,"Thriller, Drama",77.0,https://celluloidscore.com/movies/the-skin-i-live-in-2011/,0.15486111111111112,1
+viet-and-nam,Viet and Nam,2024,2020,21,Trương Minh Quý,Romance,77.0,https://celluloidscore.com/movies/viet-and-nam/,0.35000000000000003,1
+vulcanizadora,Vulcanizadora,2024,2020,21,Joel Potrykus,Comedy,77.0,https://celluloidscore.com/movies/vulcanizadora/,-0.1380952380952381,1
+apprentice-2016,Apprentice,2016,2010,21,Boo Junfeng,Drama,76.0,https://celluloidscore.com/movies/apprentice-2016/,0.135,1
+battle-royale-2000,Battle Royale,2000,2000,20,Kinji Fukasaku,"Thriller, Action",76.0,https://celluloidscore.com/movies/battle-royale-2000/,0.11666666666666665,1
+deadpool-2016,Deadpool,2016,2010,21,Tim Miller,"Action, Adventure",76.0,https://celluloidscore.com/movies/deadpool-2016/,-0.15,1
+every-you-every-me-2024,Every You Every Me,2024,2020,21,Michael Fetter Nathansky,"Drama, Romance",76.0,https://celluloidscore.com/movies/every-you-every-me-2024/,0.13333333333333333,1
+fist-of-fury-1972,Fist of Fury,1972,1970,20,Lo Wei,"Drama, Action",76.0,https://celluloidscore.com/movies/fist-of-fury-1972/,0.0,1
+khuda-kay-liye-2007,Khuda Kay Liye,2007,2000,21,Shoaib Mansoor,Drama,76.0,https://celluloidscore.com/movies/khuda-kay-liye-2007/,0.225,1
+laal-kabootar-2019,Laal Kabootar,2019,2010,21,Kamal Khan,"Crime, Thriller",76.0,https://celluloidscore.com/movies/laal-kabootar-2019/,0.425,1
+molli-and-max-in-the-future,Molli and Max in the Future,2023,2020,21,Michael Lukk Litwak,Sci-Fi,76.0,https://celluloidscore.com/movies/molli-and-max-in-the-future/,0.21000000000000002,1
+monisme-2023,Monisme,2023,2020,21,Riar Rizaldi,"Drama, Documentary",76.0,https://celluloidscore.com/movies/monisme-2023/,0.3,1
+ne-zha-2019,Ne Zha,2019,2010,21,Jiaozi,"Animation, Fantasy",76.0,https://celluloidscore.com/movies/ne-zha-2019/,0.14166666666666666,1
+solo-solitude-2016,"Solo, Solitude",2017,2010,21,Yosep Anggi Noen,"Drama, History",76.0,https://celluloidscore.com/movies/solo-solitude-2016/,-0.04821428571428572,1
+soulmate-2023,Soulmate,2023,2020,21,Min Yong-keun,"Drama, Romance",76.0,https://celluloidscore.com/movies/soulmate-2023/,0.0,1
+suspiria-1977,Suspiria,1977,1970,20,Dario Argento,Horror,76.0,https://celluloidscore.com/movies/suspiria-1977/,0.08333333333333333,1
+the-crime-is-mine,The Crime Is Mine,2023,2020,21,François Ozon,"Comedy, Thriller",76.0,https://celluloidscore.com/movies/the-crime-is-mine/,0.135,1
+the-intouchables-2011,The Intouchables,2011,2010,21,Olivier Nakache & Éric Toledano,"Comedy, Drama",76.0,https://celluloidscore.com/movies/the-intouchables-2011/,0.445,1
+vengeance-is-mine-all-others-pay-cash-2021,"Vengeance Is Mine, All Others Pay Cash",2021,2020,21,Edwin,"Action, Comedy",76.0,https://celluloidscore.com/movies/vengeance-is-mine-all-others-pay-cash-2021/,0.026666666666666672,1
+27-steps-of-may-2018,27 Steps of May,2019,2010,21,Ravi L. Bharwani,Drama,75.0,https://celluloidscore.com/movies/27-steps-of-may-2018/,0.3055555555555555,1
+3-idiots-2009,3 Idiots,2009,2000,21,Rajkumar Hirani,"Comedy, Drama",75.0,https://celluloidscore.com/movies/3-idiots-2009/,0.34375,1
+a-beautiful-mind-2001,A Beautiful Mind,2001,2000,21,Ron Howard,"Drama, Romance",75.0,https://celluloidscore.com/movies/a-beautiful-mind-2001/,0.4533333333333333,1
+a-dogs-will-2000,A Dog's Will,2000,2000,20,Guel Arraes,Comedy,75.0,https://celluloidscore.com/movies/a-dogs-will-2000/,0.42656249999999996,1
+asog-2025,Asog,2025,2020,21,Seán Devlin,"Documentary, Comedy",75.0,https://celluloidscore.com/movies/asog-2025/,0.3663461538461538,1
+egg-2007,Egg,2007,2000,21,Semih Kaplanoğlu,Drama,75.0,https://celluloidscore.com/movies/egg-2007/,0.03333333333333332,1
+everything-everywhere-all-at-once-2022,Everything Everywhere All at Once,2022,2020,21,Daniel Scheinert & Daniel Kwan,"Action, Adventure",75.0,https://celluloidscore.com/movies/everything-everywhere-all-at-once-2022/,0.3,1
+guang-2018,Guang,2018,2010,21,Quek Shio-chuan,"Drama, Music",75.0,https://celluloidscore.com/movies/guang-2018/,0.19666666666666668,1
+harry-potter-and-the-philosophers-stone-2001,Harry Potter and the Philosopher's Stone,2001,2000,21,Chris Columbus,"Fantasy, Family",75.0,https://celluloidscore.com/movies/harry-potter-and-the-philosophers-stone-2001/,0.6119047619047618,1
+hello-love-goodbye-2019,"Hello, Love, Goodbye",2019,2010,21,Cathy Garcia-Sampana,"Romance, Drama",75.0,https://celluloidscore.com/movies/hello-love-goodbye-2019/,0.4458333333333333,1
+jujutsu-kaisen-0-2021,Jujutsu Kaisen 0,2021,2020,21,Sunghoo Park,"Animation, Action",75.0,https://celluloidscore.com/movies/jujutsu-kaisen-0-2021/,0.35000000000000003,1
+kamli-2022,Kamli,2022,2020,21,Sarmad Khoosat,Drama,75.0,https://celluloidscore.com/movies/kamli-2022/,-0.23333333333333334,1
+laroy-texas,"LaRoy, Texas",2023,2020,21,Shane Atkinson,Thriller,75.0,https://celluloidscore.com/movies/laroy-texas/,0.1875,1
+lola-2023,LOLA,2022,2020,21,Andrew Legge,Drama,75.0,https://celluloidscore.com/movies/lola-2023/,0.08333333333333333,1
+lost-embrace-2004,Lost Embrace,2004,2000,21,Daniel Burman,"Drama, Comedy",75.0,https://celluloidscore.com/movies/lost-embrace-2004/,0.3,1
+one-two-jaga-2018,One Two Jaga,2018,2010,21,Namron,"Crime, Drama",75.0,https://celluloidscore.com/movies/one-two-jaga-2018/,-0.11666666666666667,1
+pk-2014,PK,2014,2010,21,Rajkumar Hirani,"Comedy, Drama",75.0,https://celluloidscore.com/movies/pk-2014/,0.3,1
+roh-2019,Roh,2019,2010,21,Emir Ezwan,"Horror, Drama",75.0,https://celluloidscore.com/movies/roh-2019/,0.35000000000000003,1
+scala-2022,Scala,2022,2020,21,Ananta Thitanat,Documentary,75.0,https://celluloidscore.com/movies/scala-2022/,0.03666666666666667,1
+snake-in-the-eagles-shadow-1978,Snake in the Eagle's Shadow,1978,1970,20,Yuen Woo-ping,"Action, Comedy",75.0,https://celluloidscore.com/movies/snake-in-the-eagles-shadow-1978/,-0.21666666666666667,1
+steve-2025,Steve,2025,2020,21,Tim Mielants,Drama,75.0,https://celluloidscore.com/movies/steve-2025/,0.06153846153846154,1
+the-butterflys-dream-2013,The Butterfly's Dream,2013,2010,21,Yılmaz Erdoğan,"Drama, Romance",75.0,https://celluloidscore.com/movies/the-butterflys-dream-2013/,0.43,1
+the-night-comes-for-us-2018,The Night Comes For Us,2018,2010,21,Timo Tjahjanto,"Action, Crime",75.0,https://celluloidscore.com/movies/the-night-comes-for-us-2018/,0.195,1
+toss-up-2004,Toss-Up,2004,2000,21,Uğur Yücel,Drama,75.0,https://celluloidscore.com/movies/toss-up-2004/,-0.07777777777777778,1
+zinda-bhaag-2013,Zinda Bhaag,2013,2010,21,Meenu Gaur & Farjad Nabi,"Drama, Family",75.0,https://celluloidscore.com/movies/zinda-bhaag-2013/,0.21666666666666665,1
+bol-2011,Bol,2011,2010,21,Shoaib Mansoor,Drama,74.0,https://celluloidscore.com/movies/bol-2011/,0.15666666666666668,1
+deadpool-2-2018,Deadpool 2,2018,2010,21,David Leitch,"Action, Comedy",74.0,https://celluloidscore.com/movies/deadpool-2-2018/,0.21500000000000002,1
+drishyam-2015,Drishyam,2015,2010,21,Nishikant Kamat,"Mystery, Thriller",74.0,https://celluloidscore.com/movies/drishyam-2015/,0.3125,1
+girls-will-be-girls-2024,Girls Will Be Girls,2024,2020,21,Shuchi Talati,Drama,74.0,https://celluloidscore.com/movies/girls-will-be-girls-2024/,0.26785714285714285,1
+harry-potter-and-the-order-of-the-phoenix-2007,Harry Potter and the Order of the Phoenix,2007,2000,21,David Yates,"Adventure, Fantasy",74.0,https://celluloidscore.com/movies/harry-potter-and-the-order-of-the-phoenix-2007/,0.04910714285714285,1
+house-of-flying-daggers-2004,House of Flying Daggers,2004,2000,21,Zhang Yimou,"Action, Romance",74.0,https://celluloidscore.com/movies/house-of-flying-daggers-2004/,0.5625,1
+ip-man-2008,Ip Man,2008,2000,21,Wilson Yip,"Drama, Action",74.0,https://celluloidscore.com/movies/ip-man-2008/,0.2833333333333333,1
+king-of-boys-2018,King of Boys,2018,2010,21,Kemi Adetiba,"Crime, Drama",74.0,https://celluloidscore.com/movies/king-of-boys-2018/,0.19999999999999998,1
+ma-rosa-2016,Ma' Rosa,2016,2010,21,Brillante Ma Mendoza,Drama,74.0,https://celluloidscore.com/movies/ma-rosa-2016/,0.08333333333333334,1
+mai-2024,Mai,2024,2020,21,Trấn Thành,"Drama, Romance",74.0,https://celluloidscore.com/movies/mai-2024/,0.0,1
+majority-2010,Majority,2010,2010,21,Seren Yüce,Drama,74.0,https://celluloidscore.com/movies/majority-2010/,-0.09791666666666668,1
+mersal-2017,Mersal,2017,2010,21,Atlee,"Thriller, Action",74.0,https://celluloidscore.com/movies/mersal-2017/,0.6,1
+organize-isler-2005,Organize İşler,2005,2000,21,Yılmaz Erdoğan,"Comedy, Crime",74.0,https://celluloidscore.com/movies/organize-isler-2005/,0.45,1
+ponniyin-selvan-part-i-2022,Ponniyin Selvan: Part I,2022,2020,21,Mani Ratnam,"Action, Adventure",74.0,https://celluloidscore.com/movies/ponniyin-selvan-part-i-2022/,0.37678571428571433,1
+ponniyin-selvan-part-ii-2023,Ponniyin Selvan: Part II,2023,2020,21,Mani Ratnam,"Action, Adventure",74.0,https://celluloidscore.com/movies/ponniyin-selvan-part-ii-2023/,0.16666666666666666,1
+superman-2025,Superman,2025,2020,21,James Gunn,"Action, Sci-Fi",74.0,https://celluloidscore.com/movies/superman-2025/,0.4285714285714286,1
+suzume-2022,Suzume,2022,2020,21,Makoto Shinkai,"Animation, Drama",74.0,https://celluloidscore.com/movies/suzume-2022/,0.27499999999999997,1
+taste-2021,Taste,2021,2020,21,Lê Bảo,Drama,74.0,https://celluloidscore.com/movies/taste-2021/,0.17857142857142858,1
+the-figurine-2009,The Figurine,2009,2000,21,Kunle Afolayan,"Drama, Thriller",74.0,https://celluloidscore.com/movies/the-figurine-2009/,0.05833333333333333,1
+the-lunchbox-2013,The Lunchbox,2013,2010,21,Ritesh Batra,"Drama, Romance",74.0,https://celluloidscore.com/movies/the-lunchbox-2013/,-0.016666666666666663,1
+the-medium-2021,The Medium,2021,2020,21,Banjong Pisanthanakun,"Horror, Mystery",74.0,https://celluloidscore.com/movies/the-medium-2021/,-0.0125,1
+tumbbad-2018,Tumbbad,2018,2010,21,Rahi Anil Barve,"Fantasy, Horror",74.0,https://celluloidscore.com/movies/tumbbad-2018/,-0.05000000000000002,1
+bunohan-2012,Bunohan,2012,2010,21,Dain Said,"Action, Drama",73.0,https://celluloidscore.com/movies/bunohan-2012/,0.17708333333333331,1
+drowning-in-holy-water-2020,Drowning in Holy Water,2020,2020,21,Navid Mahmoudi,Drama,73.0,https://celluloidscore.com/movies/drowning-in-holy-water-2020/,0.125,1
+ghilli-2004,Ghilli,2004,2000,21,Dharani,"Action, Comedy",73.0,https://celluloidscore.com/movies/ghilli-2004/,0.390625,1
+harry-potter-and-the-chamber-of-secrets-2002,Harry Potter and the Chamber of Secrets,2002,2000,21,Chris Columbus,"Adventure, Fantasy",73.0,https://celluloidscore.com/movies/harry-potter-and-the-chamber-of-secrets-2002/,-0.06000000000000001,1
+harry-potter-and-the-deathly-hallows-part-1-2010,Harry Potter and the Deathly Hallows: Part 1,2010,2010,21,David Yates,"Adventure, Fantasy",73.0,https://celluloidscore.com/movies/harry-potter-and-the-deathly-hallows-part-1-2010/,-0.26666666666666666,1
+master-2021,Master,2021,2020,21,Lokesh Kanagaraj,"Action, Thriller",73.0,https://celluloidscore.com/movies/master-2021/,-0.19999999999999993,1
+no-more-history-without-us-2024,No More History Without Us,2024,2020,21,Priscilla Brasil,Documentary,73.0,https://celluloidscore.com/movies/no-more-history-without-us-2024/,0.20833333333333334,1
+problemista,Problemista,2023,2020,21,Julio Torres,"Comedy, Drama",73.0,https://celluloidscore.com/movies/problemista/,0.09499999999999997,1
+pushpa-the-rise-2021,Pushpa: The Rise,2021,2020,21,Sukumar,"Action, Drama",73.0,https://celluloidscore.com/movies/pushpa-the-rise-2021/,0.45,1
+raging-fire-2021,Raging Fire,2021,2020,21,Benny Chan,"Action, Crime",73.0,https://celluloidscore.com/movies/raging-fire-2021/,-0.010000000000000009,1
+shuttle-life-2017,Shuttle Life,2017,2010,21,Tan Seng Kiat,Drama,73.0,https://celluloidscore.com/movies/shuttle-life-2017/,0.15555555555555556,1
+spl-kill-zone-2005,SPL: Kill Zone,2005,2000,21,Wilson Yip,"Action, Crime",73.0,https://celluloidscore.com/movies/spl-kill-zone-2005/,0.3166666666666667,1
+swimming-pool-2003,Swimming Pool,2003,2000,21,François Ozon,"Crime, Thriller",73.0,https://celluloidscore.com/movies/swimming-pool-2003/,0.3,1
+the-fall-guy-2024,The Fall Guy,2024,2020,21,David Leitch,"Action, Comedy",73.0,https://celluloidscore.com/movies/the-fall-guy-2024/,0.65,1
+the-herd-2025,The Herd,2025,2020,21,Daniel Etim Effiong,"Crime, Thriller",73.0,https://celluloidscore.com/movies/the-herd-2025/,0.325,1
+way-of-the-dragon-1972,The Way of the Dragon,1972,1970,20,Bruce Lee,"Action, Crime",73.0,https://celluloidscore.com/movies/way-of-the-dragon-1972/,0.020833333333333336,1
+bajrangi-bhaijaan-2015,Bajrangi Bhaijaan,2015,2010,21,Kabir Khan,"Comedy, Drama",72.0,https://celluloidscore.com/movies/bajrangi-bhaijaan-2015/,0.5111111111111112,1
+fearless-2006,Fearless,2006,2000,21,Ronny Yu,"Drama, Action",72.0,https://celluloidscore.com/movies/fearless-2006/,0.3,1
+ip-man-2-2010,Ip Man 2,2010,2010,21,Wilson Yip,"Action, History",72.0,https://celluloidscore.com/movies/ip-man-2-2010/,0.49000000000000005,1
+laapataa-ladies-2024,Laapataa Ladies,2024,2020,21,Kiran Rao,"Comedy, Drama",72.0,https://celluloidscore.com/movies/laapataa-ladies-2024/,0.265625,1
+lesbian-space-princess,Lesbian Space Princess,2025,2020,21,Leela Varghese & Emma Hough Hobbs,"Sci-Fi, Animation",72.0,https://celluloidscore.com/movies/lesbian-space-princess/,0.20595238095238091,1
+mat-kilau-2022,Mat Kilau: Kebangkitan Pahlawan,2022,2020,21,Syamsul Yusof,"Action, History",72.0,https://celluloidscore.com/movies/mat-kilau-2022/,0.30250000000000005,1
+rewind-2023,Rewind,2023,2020,21,Mae Cruz-Alviar,"Drama, Romance",72.0,https://celluloidscore.com/movies/rewind-2023/,-0.06282051282051282,1
+santosh-2024,Santosh,2024,2020,21,Sandhya Suri,Thriller,72.0,https://celluloidscore.com/movies/santosh-2024/,-0.07083333333333333,1
+the-crime-of-father-amaro-2002,The Crime of Father Amaro,2002,2000,21,Carlos Carrera,"Drama, Romance",72.0,https://celluloidscore.com/movies/the-crime-of-father-amaro-2002/,0.39999999999999997,1
+the-gospel-of-the-beast-2023,The Gospel of the Beast,2023,2020,21,Sheron R. Dayoc,Drama,72.0,https://celluloidscore.com/movies/the-gospel-of-the-beast-2023/,-0.3583333333333333,1
+the-grandmaster-2013,The Grandmaster,2013,2010,21,Wong Kar-Wai,"Action, Drama",72.0,https://celluloidscore.com/movies/the-grandmaster-2013/,0.475,1
+the-hobbit-the-desolation-of-smaug-2013,The Hobbit: The Desolation of Smaug,2013,2010,21,Peter Jackson,"Fantasy, Adventure",72.0,https://celluloidscore.com/movies/the-hobbit-the-desolation-of-smaug-2013/,0.425,1
+city-of-men-2007,City of Men,2007,2000,21,Paulo Morelli,Drama,71.0,https://celluloidscore.com/movies/city-of-men-2007/,0.06666666666666667,1
+flash-point-2007,Flash Point,2007,2000,21,Wilson Yip,Action,71.0,https://celluloidscore.com/movies/flash-point-2007/,-0.20625000000000002,1
+gully-boy-2019,Gully Boy,2019,2010,21,Zoya Akhtar,"Drama, Music",71.0,https://celluloidscore.com/movies/gully-boy-2019/,0.2689393939393939,1
+ip-man-4-the-finale-2019,Ip Man 4: The Finale,2019,2010,21,Wilson Yip,"Action, History",71.0,https://celluloidscore.com/movies/ip-man-4-the-finale-2019/,0.17500000000000004,1
+leo-2023,Leo,2023,2020,21,Lokesh Kanagaraj,"Action, Crime",71.0,https://celluloidscore.com/movies/leo-2023/,0.1361111111111111,1
+october-1-2014,October 1,2014,2010,21,Kunle Afolayan,"Crime, Thriller",71.0,https://celluloidscore.com/movies/october-1-2014/,0.11249999999999999,1
+ong-bak-2003,Ong-Bak,2003,2000,21,Prachya Pinkaew,"Action, Crime",71.0,https://celluloidscore.com/movies/ong-bak-2003/,0.16999999999999998,1
+sitaare-zameen-par-2025,Sitaare Zameen Par,2025,2020,21,R. S. Prasanna,"Comedy, Drama",71.0,https://celluloidscore.com/movies/sitaare-zameen-par-2025/,0.225,1
+sri-asih-2022,Sri Asih,2022,2020,21,Upi Avianto,Action,71.0,https://celluloidscore.com/movies/sri-asih-2022/,0.05,1
+sunshine-2007,Sunshine,2007,2000,21,Danny Boyle,"Sci-Fi, Thriller",71.0,https://celluloidscore.com/movies/sunshine-2007/,0.08333333333333333,1
+firaaq-2008,Firaaq,2009,2000,21,Nandita Das,Drama,70.0,https://celluloidscore.com/movies/firaaq-2008/,-0.15555555555555556,1
+girl-with-a-pearl-earring-2003,Girl with a Pearl Earring,2003,2000,21,Peter Webber,"Drama, Romance",70.0,https://celluloidscore.com/movies/girl-with-a-pearl-earring-2003/,0.3499999999999999,1
+incantation-2022,Incantation,2022,2020,21,Kevin Ko,"Horror, Mystery",70.0,https://celluloidscore.com/movies/incantation-2022/,0.06111111111111111,1
+merantau-2009,Merantau,2009,2000,21,Gareth Evans,"Action, Drama",70.0,https://celluloidscore.com/movies/merantau-2009/,0.26249999999999996,1
+moonlight-2016,Moonlight,2016,2010,21,Barry Jenkins,Drama,70.0,https://celluloidscore.com/movies/moonlight-2016/,0.38888888888888884,1
+pushpa-2-the-rule-2024,Pushpa 2 - The Rule,2024,2020,21,Sukumar,"Action, Drama",70.0,https://celluloidscore.com/movies/pushpa-2-the-rule-2024/,-0.4,1
+red-eye-2005,Red Eye,2005,2000,21,Wes Craven,"Thriller, Mystery",70.0,https://celluloidscore.com/movies/red-eye-2005/,0.3333333333333333,1
+the-boy-and-the-heron-2023,The Boy and the Heron,2023,2020,21,Hayao Miyazaki,"Animation, Fantasy",70.0,https://celluloidscore.com/movies/the-boy-and-the-heron-2023/,0.3666666666666667,1
+the-forsaken-land-2005,The Forsaken Land,2005,2000,21,Vimukthi Jayasundara,"Drama, Romance",70.0,https://celluloidscore.com/movies/the-forsaken-land-2005/,0.175,1
+the-lamb-2014,The Lamb,2014,2010,21,Kutluğ Ataman,Drama,70.0,https://celluloidscore.com/movies/the-lamb-2014/,0.10333333333333335,1
+the-wandering-earth-2-2023,The Wandering Earth 2,2023,2020,21,Frant Gwo,"Sci-Fi, Action",70.0,https://celluloidscore.com/movies/the-wandering-earth-2-2023/,0.375,1
+fantastic-beasts-and-where-to-find-them-2016,Fantastic Beasts and Where to Find Them,2016,2010,21,David Yates,"Fantasy, Adventure",69.0,https://celluloidscore.com/movies/fantastic-beasts-and-where-to-find-them-2016/,0.009999999999999998,1
+inside-a-funeral-hall-2022,Inside a Funeral Hall,2022,2020,21,Lee Ho-hyun,Drama,69.0,https://celluloidscore.com/movies/inside-a-funeral-hall-2022/,0.21000000000000002,1
+perfect-strangers-2016,Perfect Strangers,2016,2010,21,Paolo Genovese,"Comedy, Drama",69.0,https://celluloidscore.com/movies/perfect-strangers-2016/,-0.004999999999999988,1
+singing-in-graveyards-2016,Singing in Graveyards,2016,2010,21,Bradley Liew,Drama,69.0,https://celluloidscore.com/movies/singing-in-graveyards-2016/,0.033333333333333326,1
+the-villainess-2017,The Villainess,2017,2010,21,Jung Byung-gil,"Action, Thriller",69.0,https://celluloidscore.com/movies/the-villainess-2017/,0.2,1
+the-wedding-party-2016,The Wedding Party,2016,2010,21,Kemi Adetiba,"Comedy, Romance",69.0,https://celluloidscore.com/movies/the-wedding-party-2016/,0.17977272727272728,1
+anikulapo-2022,Anikulapo,2022,2020,21,Kunle Afolayan,"Fantasy, Drama",68.0,https://celluloidscore.com/movies/anikulapo-2022/,0.375,1
+dangal-2016,Dangal,2016,2010,21,Nitesh Tiwari,"Drama, Sport",68.0,https://celluloidscore.com/movies/dangal-2016/,0.4600000000000001,1
+detective-chinatown-1900,Detective Chinatown 1900,2025,2020,21,"Chen Sicheng, Dai Mo","Comedy, Mystery",68.0,https://celluloidscore.com/movies/detective-chinatown-1900/,0.21666666666666667,1
+ip-man-3-2015,Ip Man 3,2015,2010,21,Wilson Yip,"Action, Drama",68.0,https://celluloidscore.com/movies/ip-man-3-2015/,0.4,1
+mucize-2015,Miracle,2015,2010,21,Mahsun Kırmızıgül,Drama,68.0,https://celluloidscore.com/movies/mucize-2015/,0.2333333333333333,1
+phone-swap-2012,Phone Swap,2012,2010,21,Kunle Afolayan,"Comedy, Romance",68.0,https://celluloidscore.com/movies/phone-swap-2012/,0.45999999999999996,1
+sheriff-narko-integriti-2024,Sheriff: Narko Integriti,2024,2020,21,Syafiq Yusof,"Crime, Action",68.0,https://celluloidscore.com/movies/sheriff-narko-integriti-2024/,-0.02619047619047619,1
+the-big-boss-1971,The Big Boss,1971,1970,20,Lo Wei,Action,68.0,https://celluloidscore.com/movies/the-big-boss-1971/,-0.225,1
+exhuma-2024,Exhuma,2024,2020,21,Jang Jae-hyun,"Mystery, Horror",67.0,https://celluloidscore.com/movies/exhuma-2024/,-0.11666666666666665,1
+half-of-a-yellow-sun-2013,Half of a Yellow Sun,2013,2010,21,Biyi Bandele,"Drama, Romance",67.0,https://celluloidscore.com/movies/half-of-a-yellow-sun-2013/,0.44000000000000006,1
+hunger-2023,Hunger,2023,2020,21,Sitisiri Mongkolsiri,"Drama, Thriller",67.0,https://celluloidscore.com/movies/hunger-2023/,0.7250000000000001,1
+jailer-2023,Jailer,2023,2020,21,Nelson Dilipkumar,"Action, Crime",67.0,https://celluloidscore.com/movies/jailer-2023/,-0.10416666666666666,1
+kalki-2898-ad-2024,Kalki 2898 AD,2024,2020,21,Nag Ashwin,"Drama, Action",67.0,https://celluloidscore.com/movies/kalki-2898-ad-2024/,-0.013888888888888895,1
+anthropoid-2016,Anthropoid,2016,2010,21,Sean Ellis,"History, Thriller",66.0,https://celluloidscore.com/movies/anthropoid-2016/,0.2555555555555556,1
+eski-ya-da-yok-2014,Siccîn,2014,2010,21,Alper Mestçi,Horror,66.0,https://celluloidscore.com/movies/eski-ya-da-yok-2014/,-0.041666666666666664,1
+jawan-2023,Jawan,2023,2020,21,Atlee,"Action, Thriller",66.0,https://celluloidscore.com/movies/jawan-2023/,-0.05396825396825397,1
+kung-fu-jungle-2014,Kung Fu Jungle,2014,2010,21,Teddy Chan Tak-Sam,"Action, Thriller",66.0,https://celluloidscore.com/movies/kung-fu-jungle-2014/,0.24999999999999997,1
+living-in-bondage-breaking-free-2019,Living in Bondage: Breaking Free,2019,2010,21,Ramsey Nouah,"Drama, Thriller",66.0,https://celluloidscore.com/movies/living-in-bondage-breaking-free-2019/,0.26666666666666666,1
+munafik-2-2018,Munafik 2,2018,2010,21,Syamsul Yusof,"Horror, Drama",66.0,https://celluloidscore.com/movies/munafik-2-2018/,-0.125,1
+the-hobbit-an-unexpected-journey-2012,The Hobbit: An Unexpected Journey,2012,2010,21,Peter Jackson,"Adventure, Fantasy",66.0,https://celluloidscore.com/movies/the-hobbit-an-unexpected-journey-2012/,0.01666666666666666,1
+the-wandering-earth-2019,The Wandering Earth,2019,2010,21,Frant Gwo,"Sci-Fi, Action",66.0,https://celluloidscore.com/movies/the-wandering-earth-2019/,0.09999999999999998,1
+free-fire-2017,Free Fire,2017,2010,21,Ben Wheatley,"Action, Crime",65.0,https://celluloidscore.com/movies/free-fire-2017/,0.125,1
+the-prosecutor-2024,The Prosecutor,2024,2020,21,Donnie Yen,"Action, Drama",65.0,https://celluloidscore.com/movies/the-prosecutor-2024/,0.13333333333333336,1
+behind-the-scenes-2025,Behind the Scenes,2025,2020,21,Funke Akindele,"Drama, Comedy",64.0,https://celluloidscore.com/movies/behind-the-scenes-2025/,0.07222222222222222,1
+big-brother-2018,Big Brother,2018,2010,21,Kam Ka-wai,"Action, Drama",64.0,https://celluloidscore.com/movies/big-brother-2018/,0.43000000000000005,1
+breakfast-on-pluto-2005,Breakfast on Pluto,2005,2000,21,Neil Jordan,"Drama, Comedy",64.0,https://celluloidscore.com/movies/breakfast-on-pluto-2005/,0.375,1
+chhaava-2025,Chhaava,2025,2020,21,Laxman Utekar,"History, Action",64.0,https://celluloidscore.com/movies/chhaava-2025/,0.039999999999999994,1
+instructions-not-included-2013,Instructions Not Included,2013,2010,21,Eugenio Derbez,"Comedy, Drama",64.0,https://celluloidscore.com/movies/instructions-not-included-2013/,0.30416666666666664,1
+kapoor-sons-2016,Kapoor & Sons,2016,2010,21,Shakun Batra,"Drama, Romance",64.0,https://celluloidscore.com/movies/kapoor-sons-2016/,-0.08750000000000001,1
+sister-midnight,Sister Midnight,2024,2020,21,Karan Kandhari,Drama,64.0,https://celluloidscore.com/movies/sister-midnight/,0.041282051282051285,1
+the-hobbit-the-battle-of-the-five-armies-2014,The Hobbit: The Battle of the Five Armies,2014,2010,21,Peter Jackson,"Action, Adventure",64.0,https://celluloidscore.com/movies/the-hobbit-the-battle-of-the-five-armies-2014/,0.0,1
+22-bahnen,22 Bahnen,2025,2020,21,Mia Maariel Meyer,Drama,63.0,https://celluloidscore.com/movies/22-bahnen/,0.0,1
+emilia-perez,Emilia Pérez,2024,2020,21,Jacques Audiard,"Music, Crime",63.0,https://celluloidscore.com/movies/emilia-perez/,0.0875,1
+mulan-2020,Mulan,2020,2020,21,Niki Caro,"Adventure, Fantasy",63.0,https://celluloidscore.com/movies/mulan-2020/,0.25,1
+om-shanti-om-2007,Om Shanti Om,2007,2000,21,Farah Khan,"Comedy, Thriller",63.0,https://celluloidscore.com/movies/om-shanti-om-2007/,0.056666666666666664,1
+salaar-part-1-ceasefire-2023,Salaar: Part 1 - Ceasefire,2023,2020,21,Prashanth Neel,"Action, Crime",63.0,https://celluloidscore.com/movies/salaar-part-1-ceasefire-2023/,0.1,1
+stree-2-2024,Stree 2,2024,2020,21,Amar Kaushik,"Horror, Comedy",63.0,https://celluloidscore.com/movies/stree-2-2024/,-0.0033333333333333214,1
+warkop-dki-reborn-2016,Warkop DKI Reborn: Jangkrik Boss! Part 1,2016,2010,21,Anggy Umbara,"Comedy, Action",63.0,https://celluloidscore.com/movies/warkop-dki-reborn-2016/,0.2791666666666667,1
+elite-squad-2007,Elite Squad,2007,2000,21,José Padilha,"Action, Crime",62.0,https://celluloidscore.com/movies/elite-squad-2007/,0.35,1
+animal-2023,Animal,2023,2020,21,Sandeep Reddy Vanga,"Action, Crime",61.0,https://celluloidscore.com/movies/animal-2023/,0.0888888888888889,1
+dunki-2023,Dunki,2023,2020,21,Rajkumar Hirani,"Adventure, Comedy",61.0,https://celluloidscore.com/movies/dunki-2023/,-0.10416666666666666,1
+lionheart-2018,Lionheart,2018,2010,21,Genevieve Nnaji,"Drama, Comedy",61.0,https://celluloidscore.com/movies/lionheart-2018/,0.315,1
+rocky-aur-rani-kii-prem-kahaani-2023,Rocky Aur Rani Kii Prem Kahaani,2023,2020,21,Karan Johar,"Comedy, Drama",61.0,https://celluloidscore.com/movies/rocky-aur-rani-kii-prem-kahaani-2023/,0.28750000000000003,1
+sakra-2023,Sakra,2023,2020,21,Donnie Yen & Kam Ka-wai,"Action, Adventure",61.0,https://celluloidscore.com/movies/sakra-2023/,0.425,1
+blade-ii-2002,Blade II,2002,2000,21,Guillermo del Toro,"Fantasy, Horror",60.0,https://celluloidscore.com/movies/blade-ii-2002/,0.056623376623376624,1
+omo-ghetto-the-saga-2020,Omo Ghetto: The Saga,2020,2020,21,Funke Akindele & JJC Skillz,"Action, Comedy",60.0,https://celluloidscore.com/movies/omo-ghetto-the-saga-2020/,0.19375,1
+sultan-2016,Sultan,2016,2010,21,Ali Abbas Zafar,"Drama, Action",59.0,https://celluloidscore.com/movies/sultan-2016/,-0.029999999999999992,1
+tom-yum-goong-2005,The Protector,2005,2000,21,Prachya Pinkaew,"Action, Crime",59.0,https://celluloidscore.com/movies/tom-yum-goong-2005/,0.075,1
+ae-dil-hai-mushkil-2016,Ae Dil Hai Mushkil,2016,2010,21,Karan Johar,"Romance, Drama",58.0,https://celluloidscore.com/movies/ae-dil-hai-mushkil-2016/,0.2833333333333333,1
+brahmastra-part-one-shiva-2022,Brahmāstra Part One: Shiva,2022,2020,21,Ayan Mukerji,"Action, Adventure",58.0,https://celluloidscore.com/movies/brahmastra-part-one-shiva-2022/,0.018750000000000017,1
+saiyaara-2025,Saiyaara,2025,2020,21,Mohit Suri,"Romance, Drama",58.0,https://celluloidscore.com/movies/saiyaara-2025/,0.04999999999999999,1
+the-battle-at-lake-changjin-2021,The Battle at Lake Changjin,2021,2020,21,Chen Kaige & Tsui Hark & Dante Lam Chiu-yin,"War, Action",58.0,https://celluloidscore.com/movies/the-battle-at-lake-changjin-2021/,0.25,1
+tron-legacy-2010,TRON: Legacy,2010,2010,21,Joseph Kosinski,"Adventure, Action",58.0,https://celluloidscore.com/movies/tron-legacy-2010/,0.033333333333333326,1
+legend-of-the-fist-the-return-of-chen-zhen-2010,Legend of the Fist: The Return of Chen Zhen,2010,2010,21,Andrew Lau Wai-Keung,"Drama, Action",57.0,https://celluloidscore.com/movies/legend-of-the-fist-the-return-of-chen-zhen-2010/,0.0,1
+munjya-2024,Munjya,2024,2020,21,Aditya Sarpotdar,"Comedy, Horror",57.0,https://celluloidscore.com/movies/munjya-2024/,0.07999999999999999,1
+anna-2019,Anna,2019,2010,21,Luc Besson,"Action, Adventure",56.0,https://celluloidscore.com/movies/anna-2019/,0.4444444444444445,1
+beast-2022,Beast,2022,2020,21,Nelson Dilipkumar,"Action, Adventure",56.0,https://celluloidscore.com/movies/beast-2022/,-0.18214285714285716,1
+ek-tha-tiger-2012,Ek Tha Tiger,2012,2010,21,Kabir Khan,"Action, Thriller",56.0,https://celluloidscore.com/movies/ek-tha-tiger-2012/,-0.041666666666666664,1
+the-lord-of-the-rings-the-war-of-the-rohirrim-2024,The Lord of the Rings: The War of the Rohirrim,2024,2020,21,Kenji Kamiyama,"Animation, Fantasy",56.0,https://celluloidscore.com/movies/the-lord-of-the-rings-the-war-of-the-rohirrim-2024/,0.10892857142857143,1
+in-the-heart-of-the-sea-2015,In the Heart of the Sea,2015,2010,21,Ron Howard,"Thriller, Drama",54.0,https://celluloidscore.com/movies/in-the-heart-of-the-sea-2015/,0.23750000000000002,1
+pathaan-2023,Pathaan,2023,2020,21,Siddharth Anand,"Action, Thriller",54.0,https://celluloidscore.com/movies/pathaan-2023/,0.11500000000000002,1
+wolf-warrior-2-2017,Wolf Warrior 2,2017,2010,21,Wu Jing,"Action, War",54.0,https://celluloidscore.com/movies/wolf-warrior-2-2017/,0.22142857142857145,1
+fantastic-beasts-the-secrets-of-dumbledore-2022,Fantastic Beasts: The Secrets of Dumbledore,2022,2020,21,David Yates,"Fantasy, Adventure",53.0,https://celluloidscore.com/movies/fantastic-beasts-the-secrets-of-dumbledore-2022/,-0.0050000000000000044,1
+housefull-2010,Housefull,2010,2010,21,Sajid Khan,"Comedy, Romance",53.0,https://celluloidscore.com/movies/housefull-2010/,-0.07999999999999999,1
+in-time-2011,In Time,2011,2010,21,Andrew Niccol,"Action, Thriller",53.0,https://celluloidscore.com/movies/in-time-2011/,0.3222222222222222,1
+fantastic-beasts-the-crimes-of-grindelwald-2018,Fantastic Beasts: The Crimes of Grindelwald,2018,2010,21,David Yates,"Fantasy, Adventure",52.0,https://celluloidscore.com/movies/fantastic-beasts-the-crimes-of-grindelwald-2018/,0.0,1
+recep-ivedik-2008,Recep Ivedik,2008,2000,21,Togan Gökbakar,Comedy,50.0,https://celluloidscore.com/movies/recep-ivedik-2008/,-0.09999999999999998,1
+zero-2018,Zero,2018,2010,21,Aanand L. Rai,"Romance, Drama",47.0,https://celluloidscore.com/movies/zero-2018/,-0.17380952380952383,1
+the-garfield-movie-2024,The Garfield Movie,2024,2020,21,Mark Dindal,"Adventure, Animation",45.0,https://celluloidscore.com/movies/the-garfield-movie-2024/,0.20416666666666664,1
+transcendence-2014,Transcendence,2014,2010,21,Wally Pfister,"Thriller, Sci-Fi",43.0,https://celluloidscore.com/movies/transcendence-2014/,0.215,1

@@ -266,7 +266,6 @@ else:
 - Filter dashboard dapat mengubah hasil dibanding notebook. Periode dan unit analisis selalu ditampilkan.
 
 ### Sumber dan atribusi
-### Sumber dan atribusi
 Dataset: **Celluloid**, snapshot manifest 30 November 2026. Data diolah menjadi tabel CSV oleh CineSensia. Penerbit menawarkan CC BY 4.0 untuk materi yang tercakup; materi pihak ketiga termasuk poster tidak otomatis berada di bawah lisensi tersebut. Teks ulasan asli tidak disertakan. URL dan nama penulis tetap dicatat di tabel ulasan.
 
 Aplikasi menampilkan poster film menggunakan tautan URL yang disediakan pada data sumber Celluloid, serta menyediakan kartu film bawaan sebagai tampilan alternatif apabila URL poster tidak tersedia. Poster merupakan aset pihak ketiga dan tidak diklaim sebagai bagian dari karya orisinal CineSensia.
